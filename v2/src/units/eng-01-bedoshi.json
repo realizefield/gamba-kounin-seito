@@ -1,0 +1,424 @@
+{
+ "id": "eng-01-bedoshi",
+ "subject": "英語",
+ "series": "高認 中学英語やりなおし",
+ "no": "第1章",
+ "title": "be動詞（am / are / is）",
+ "goals": [
+  "「〜です」「〜にいる」を英語で言える",
+  "am / are / is を正しく選べる",
+  "「〜ではない」「〜ですか？」が言える"
+ ],
+ "sections": [
+  {
+   "h": "be動詞は「〜です」「〜にいる」",
+   "point": [
+    "be動詞 ＝ **am / are / is**",
+    "意味は2つ　**「〜です」**と**「〜にいる」**"
+   ],
+   "extitle": "例文まとめ　I am 〜.",
+   "examples": [
+    [
+     "I am a teacher.",
+     "私は先生です。",
+     "アイ アム ア ティーチャー"
+    ],
+    [
+     "I am happy.",
+     "私はうれしいです。",
+     "アイ アム ハッピー"
+    ],
+    [
+     "I am in the kitchen.",
+     "私は台所にいます。",
+     "アイ アム イン ザ キッチン"
+    ],
+    [
+     "I am at school.",
+     "私は学校にいます。",
+     "アイ アム アット スクール"
+    ],
+    [
+     "I am from Japan.",
+     "私は日本の出身です。",
+     "アイ アム フロム ジャパン"
+    ]
+   ],
+   "note": "**in** 〜の中に　**at** 〜（の場所）に　**from** 〜から（出身）"
+  },
+  {
+   "h": "だれのことかで am / are / is が変わる",
+   "rows": [
+    [
+     "I（私）",
+     "[[am]]"
+    ],
+    [
+     "you・we・they（2人以上も）",
+     "[[are]]"
+    ],
+    [
+     "he・she・it（Tom など1人・1つ）",
+     "[[is]]"
+    ]
+   ],
+   "examples": [
+    [
+     "You are a nurse.",
+     "あなたは看護師です。",
+     "ユー アー ア ナース"
+    ],
+    [
+     "He is in the park.",
+     "彼は公園にいます。",
+     "ヒー イズ イン ザ パーク"
+    ],
+    [
+     "She is from Korea.",
+     "彼女は韓国の出身です。",
+     "シー イズ フロム コリア"
+    ],
+    [
+     "It is a cat.",
+     "それはねこです。",
+     "イット イズ ア キャット"
+    ],
+    [
+     "We are friends.",
+     "私たちは友だちです。",
+     "ウィー アー フレンズ"
+    ],
+    [
+     "They are at home.",
+     "彼らは家にいます。",
+     "ゼイ アー アット ホーム"
+    ]
+   ]
+  },
+  {
+   "h": "「〜ではない」は not をつける",
+   "point": [
+    "be動詞のうしろに [[not]]",
+    "is not → [[isn't]]　are not → [[aren't]]　I am not → [[I'm not]]"
+   ],
+   "examples": [
+    [
+     "I am not a teacher.",
+     "私は先生ではありません。",
+     "アイ アム ノット ア ティーチャー"
+    ],
+    [
+     "He is not in the kitchen.",
+     "彼は台所にいません。",
+     "ヒー イズ ノット イン ザ キッチン"
+    ],
+    [
+     "They aren't from Japan.",
+     "彼らは日本の出身ではありません。",
+     "ゼイ アーント フロム ジャパン"
+    ]
+   ]
+  },
+  {
+   "h": "「〜ですか？」は be動詞を前に出す",
+   "point": [
+    "be動詞を [[文のはじめ]] に出して、最後に ？",
+    "答えは Yes, 〜 am/are/is.　No, 〜 not."
+   ],
+   "examples": [
+    [
+     "Are you a student?",
+     "あなたは学生ですか。",
+     "アー ユー ア スチューデント"
+    ],
+    [
+     "― Yes, I am. / No, I'm not.",
+     "はい／いいえ",
+     "イエス アイ アム ／ ノー アイム ノット"
+    ],
+    [
+     "Is he at school?",
+     "彼は学校にいますか。",
+     "イズ ヒー アット スクール"
+    ],
+    [
+     "― Yes, he is. / No, he isn't.",
+     "はい／いいえ",
+     "イエス ヒー イズ ／ ノー ヒー イズント"
+    ]
+   ]
+  }
+ ],
+ "quiz": [
+  [
+   "I (　　) a student.",
+   [
+    "am",
+    "are",
+    "is",
+    "be"
+   ],
+   0,
+   "I には am"
+  ],
+  [
+   "She (　　) a nurse.",
+   [
+    "am",
+    "are",
+    "is",
+    "be"
+   ],
+   2,
+   "she には is"
+  ],
+  [
+   "We (　　) friends.",
+   [
+    "am",
+    "are",
+    "is",
+    "be"
+   ],
+   1,
+   "we には are"
+  ],
+  [
+   "Tom (　　) in the park.",
+   [
+    "am",
+    "are",
+    "is",
+    "be"
+   ],
+   2,
+   "Tom は1人 → is"
+  ],
+  [
+   "They (　　) at home.",
+   [
+    "am",
+    "are",
+    "is",
+    "be"
+   ],
+   1,
+   "they には are"
+  ],
+  [
+   "My mother (　　) in the kitchen.",
+   [
+    "am",
+    "are",
+    "is",
+    "be"
+   ],
+   2,
+   "my mother は1人 → is"
+  ],
+  [
+   "「私は熊本の出身です」 I am (　　) Kumamoto.",
+   [
+    "in",
+    "at",
+    "from",
+    "to"
+   ],
+   2,
+   "出身は from"
+  ],
+  [
+   "「彼は学校にいます」 He is (　　) school.",
+   [
+    "at",
+    "from",
+    "a",
+    "to"
+   ],
+   0,
+   "at school ＝ 学校に"
+  ],
+  [
+   "I am in the kitchen. の意味は？",
+   [
+    "私は台所です。",
+    "私は台所にいます。",
+    "私は台所が好きです。",
+    "私は台所に行きます。"
+   ],
+   1,
+   "be動詞＋場所 ＝「〜にいる」"
+  ],
+  [
+   "You are a teacher. の意味は？",
+   [
+    "あなたは先生です。",
+    "私は先生です。",
+    "彼は先生です。",
+    "あなたは先生でした。"
+   ],
+   0,
+   "you ＝ あなた"
+  ],
+  [
+   "「私は先生ではありません」 I (　　) a teacher.",
+   [
+    "not am",
+    "am not",
+    "is not",
+    "are not"
+   ],
+   1,
+   "not は be動詞のうしろ"
+  ],
+  [
+   "「彼は台所にいません」 He (　　) in the kitchen.",
+   [
+    "isn't",
+    "aren't",
+    "amn't",
+    "not is"
+   ],
+   0,
+   "is not → isn't"
+  ],
+  [
+   "「彼らは中国の出身ではありません」 They (　　) from China.",
+   [
+    "isn't",
+    "not are",
+    "aren't",
+    "am not"
+   ],
+   2,
+   "are not → aren't"
+  ],
+  [
+   "(　　) you a student?",
+   [
+    "Am",
+    "Are",
+    "Is",
+    "Do"
+   ],
+   1,
+   "you には are。前に出す"
+  ],
+  [
+   "(　　) she at school?",
+   [
+    "Am",
+    "Are",
+    "Is",
+    "Does"
+   ],
+   2,
+   "she には is。前に出す"
+  ],
+  [
+   "Are you from Japan? ― Yes, (　　).",
+   [
+    "I am",
+    "you are",
+    "I'm",
+    "he is"
+   ],
+   0,
+   "you で聞かれたら I で答える。文の最後は I'm にしない"
+  ],
+  [
+   "Is he your brother? ― No, (　　).",
+   [
+    "he is",
+    "he isn't",
+    "I'm not",
+    "she isn't"
+   ],
+   1,
+   "No のあとは not の形"
+  ],
+  [
+   "Is Tom in the park? ― Yes, (　　).",
+   [
+    "he are",
+    "he is",
+    "it is",
+    "she is"
+   ],
+   1,
+   "Tom は he で答える"
+  ],
+  [
+   "「彼らは家にいますか」",
+   [
+    "They are at home?",
+    "Are they at home?",
+    "Is they at home?",
+    "Are at home they?"
+   ],
+   1,
+   "are を前に出す"
+  ],
+  [
+   "She is not from Korea. の意味は？",
+   [
+    "彼女は韓国の出身です。",
+    "彼女は韓国にいます。",
+    "彼女は韓国の出身ではありません。",
+    "彼女は韓国に行きません。"
+   ],
+   2,
+   "not ＝ 〜ではない"
+  ]
+ ],
+ "cards": [
+  [
+   "私は先生です。",
+   "I am a teacher."
+  ],
+  [
+   "私は台所にいます。",
+   "I am in the kitchen."
+  ],
+  [
+   "私は学校にいます。",
+   "I am at school."
+  ],
+  [
+   "私は日本の出身です。",
+   "I am from Japan."
+  ],
+  [
+   "彼は公園にいます。",
+   "He is in the park."
+  ],
+  [
+   "私たちは友だちです。",
+   "We are friends."
+  ],
+  [
+   "彼らは家にいます。",
+   "They are at home."
+  ],
+  [
+   "私は先生ではありません。",
+   "I am not a teacher."
+  ],
+  [
+   "彼は台所にいません。",
+   "He is not in the kitchen."
+  ],
+  [
+   "あなたは学生ですか。",
+   "Are you a student?"
+  ],
+  [
+   "― はい、そうです。",
+   "Yes, I am."
+  ],
+  [
+   "彼は学校にいますか。",
+   "Is he at school?"
+  ]
+ ]
+}
