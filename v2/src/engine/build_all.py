@@ -9,6 +9,9 @@ out = root / "out"; out.mkdir(exist_ok=True)
 units = [json.loads(p.read_text(encoding="utf8")) for p in sorted((root / "units").glob("*.json"))]
 for p in sorted((root / "units").glob("*.json")):
     subprocess.run([sys.executable, str(root / "engine/build.py"), str(p), str(out)], check=True)
+import shutil
+if (root / "img").exists():
+    shutil.copytree(root / "img", out / "img", dirs_exist_ok=True)
 groups = {}
 for u in units: groups.setdefault(u["subject"], []).append(u)
 css = (root / "engine/web.css").read_text(encoding="utf8")

@@ -16,3 +16,7 @@ node engine/render.js out/<id>.print.html out/<id>.pdf   # PDFを作る（Playwr
 ```
 PDFの日本語フォントは BIZ UDPゴシック（`npm pack @fontsource/biz-udpgothic` の 400.css / 700.css と files/ を `fonts/` に置く）。
 英語 第1章のPDFだけは手組み版（`build_eng01.py` + `text.css` + `render.js`）。
+
+## イラスト
+`img/<教材id>-<ポイント番号>.png`（例 `img/seikei-02-kokkai-3.png`）を置いてビルドすると、そのポイントの右上に入ります。
+ChatGPT への依頼文はプロジェクトの「イラスト依頼文_ChatGPT用.md」。

@@ -17,8 +17,16 @@ def md(s):
 def plain(s):
     return re.sub(r"\[\[(.+?)\]\]|\*\*(.+?)\*\*", lambda m: m.group(1) or m.group(2), s)
 
+IMGDIR = HERE.parent / "img"
+UID = ""
+
 def section_html(i, s):
     h = f'<div class="sec"><h2><span class="num">{i}</span>{md(s["h"])}</h2>'
+    for ext in ("png", "jpg", "webp"):
+        f = IMGDIR / f"{UID}-{i}.{ext}"
+        if f.exists():
+            h += f'<img class="ill" src="img/{f.name}" alt="">'
+            break
     if s.get("point"):
         h += '<div class="point"><div class="pt">ポイント</div><ul>' + "".join(f"<li>{md(p)}</li>" for p in s["point"]) + "</ul></div>"
     if s.get("rows"):
@@ -88,6 +96,7 @@ if __name__ == "__main__":
     src, out = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
     out.mkdir(parents=True, exist_ok=True)
     u = json.loads(src.read_text(encoding="utf8"))
+    UID = u["id"]
     (out / f'{u["id"]}.print.html').write_text(build_print(u), encoding="utf8")
     (out / f'{u["id"]}.html').write_text(build_web(u), encoding="utf8")
     print("built", u["id"])

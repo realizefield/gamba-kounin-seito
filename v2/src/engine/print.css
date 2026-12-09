@@ -41,3 +41,4 @@ table.atab td { padding: 2mm; border-bottom: 1px solid #eee; vertical-align: top
 .cv-goal { background: #fff; border: 2px solid #2a9d8f; border-radius: 4mm; padding: 4mm 6mm; margin-bottom: 6mm; font-size: 12.5pt; line-height: 1.8; }
 .cv-goal ol { margin: 1mm 0 0; padding-left: 6mm; } .cv-goal p { margin: 1mm 0; } .small { font-size: 10.5pt; color: #666; } .gt { font-weight: 700; color: #2a9d8f; }
 .cv-name { position: absolute; bottom: 14mm; left: 6mm; font-size: 13pt; }
+.ill { float: right; width: 52mm; margin: 0 0 2mm 4mm; border-radius: 3mm; } .sec::after { content: ""; display: block; clear: both; }
