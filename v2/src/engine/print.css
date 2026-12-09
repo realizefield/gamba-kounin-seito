@@ -50,3 +50,6 @@ table.atab td { padding: 2mm; border-bottom: 1px solid #eee; vertical-align: top
 .toct { width: 100%; border-collapse: collapse; font-size: 13pt; } .toct td { padding: 3.5mm 2mm; border-bottom: 1px dotted #bbb; }
 .toct .tno { width: 22mm; color: var(--c); font-weight: 700; } .toct .tp { width: 15mm; text-align: right; }
 .ill { float: right; width: 52mm; margin: 0 0 2mm 4mm; border-radius: 3mm; } .sec::after { content: ""; display: block; clear: both; }
+.cv-gamba { background: #eef3fb; border-left: 5px solid #0b3f8a; border-radius: 2mm; padding: 3mm 5mm; margin-bottom: 6mm; font-size: 12pt; line-height: 1.7; }
+.cv-gamba .gt { color: #0b3f8a; } .cv-gamba ul { margin: 1mm 0; padding-left: 6mm; } .cv-gamba p { margin: 0; }
+.cv-ttl { margin: 8mm 0 8mm; }

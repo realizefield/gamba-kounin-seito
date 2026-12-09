@@ -1,46 +1,467 @@
 {
- "id": "eng-02-ippandoshi", "subject": "英語", "series": "高認 中学英語やりなおし", "no": "第2章", "title": "一般動詞",
- "goals": ["「〜する」を英語で言える", "he / she のとき動詞に s をつけられる", "do / does で「〜しない」「〜しますか？」が言える"],
+ "id": "eng-02-ippandoshi",
+ "subject": "英語",
+ "series": "高認 中学英語やりなおし",
+ "no": "第2章",
+ "title": "一般動詞",
+ "goals": [
+  "「〜する」を英語で言える",
+  "he / she のとき動詞に s をつけられる",
+  "do / does で「〜しない」「〜しますか？」が言える"
+ ],
  "sections": [
-  {"h": "一般動詞は「〜する」", "point": ["be動詞（am / are / is）以外の動詞 ＝ **一般動詞**", "be動詞といっしょに使わない　× I am play tennis."], "extitle": "例文まとめ　I 〜.",
-   "examples": [["I play tennis.", "私はテニスをします。", "アイ プレイ テニス"], ["I like music.", "私は音楽が好きです。", "アイ ライク ミュージック"], ["I study English.", "私は英語を勉強します。", "アイ スタディ イングリッシュ"], ["I live in Kumamoto.", "私は熊本に住んでいます。", "アイ リヴ イン クマモト"], ["I go to school by bus.", "私はバスで学校に行きます。", "アイ ゴウ トゥ スクール バイ バス"]],
-   "note": "**by** bus　バスで　　**on** Sunday　日曜日に　　**at** six　6時に"},
-  {"h": "「いつも」「ときどき」をつける", "point": ["always / often / sometimes は **動詞の前**"],
-   "examples": [["I always get up at six.", "私はいつも6時に起きます。", "アイ オールウェイズ ゲット アップ アット シックス"], ["I often watch TV.", "私はよくテレビを見ます。", "アイ オフン ウォッチ ティーヴィー"], ["I sometimes cook dinner.", "私はときどき夕食を作ります。", "アイ サムタイムズ クック ディナー"], ["I play soccer on Sunday.", "私は日曜日にサッカーをします。", "アイ プレイ サッカー オン サンデイ"]],
-   "note": "**always** いつも　**often** よく　**sometimes** ときどき"},
-  {"h": "he / she のときは動詞に s", "point": ["he・she・it・Tom など1人のとき → 動詞に [[s]]", "study → [[studies]]　go → [[goes]]　have → [[has]]"],
-   "examples": [["He plays tennis.", "彼はテニスをします。", "ヒー プレイズ テニス"], ["She likes music.", "彼女は音楽が好きです。", "シー ライクス ミュージック"], ["Tom studies English.", "トムは英語を勉強します。", "トム スタディズ イングリッシュ"], ["He goes to school.", "彼は学校に行きます。", "ヒー ゴウズ トゥ スクール"], ["My mother has a car.", "母は車を持っています。", "マイ マザー ハズ ア カー"]]},
-  {"h": "「〜しない」は don't / doesn't", "point": ["動詞の前に [[don't]]（he / she のときは [[doesn't]]）", "doesn't のあとの動詞は s をとる　× He doesn't plays."],
-   "examples": [["I don't like coffee.", "私はコーヒーが好きではありません。", "アイ ドウント ライク コーフィー"], ["We don't watch TV.", "私たちはテレビを見ません。", "ウィー ドウント ウォッチ ティーヴィー"], ["He doesn't play tennis.", "彼はテニスをしません。", "ヒー ダズント プレイ テニス"], ["She doesn't have a car.", "彼女は車を持っていません。", "シー ダズント ハヴ ア カー"]]},
-  {"h": "「〜しますか？」は Do / Does を前に", "point": ["文のはじめに [[Do]]（he / she のときは [[Does]]）", "答えは Yes, 〜 do / does.　No, 〜 don't / doesn't."],
-   "examples": [["Do you like music?", "あなたは音楽が好きですか。", "ドゥ ユー ライク ミュージック"], ["― Yes, I do. / No, I don't.", "はい／いいえ", "イエス アイ ドゥ ／ ノー アイ ドウント"], ["Does she play tennis?", "彼女はテニスをしますか。", "ダズ シー プレイ テニス"], ["― Yes, she does. / No, she doesn't.", "はい／いいえ", "イエス シー ダズ ／ ノー シー ダズント"], ["Where do you live?", "あなたはどこに住んでいますか。", "ウェア ドゥ ユー リヴ"], ["― I live in Kumamoto.", "熊本に住んでいます。", "アイ リヴ イン クマモト"]]}
+  {
+   "h": "一般動詞は「〜する」",
+   "point": [
+    "be動詞（am / are / is）以外の動詞 ＝ **一般動詞**",
+    "be動詞といっしょに使わない　× I am play tennis."
+   ],
+   "extitle": "例文まとめ　I 〜.",
+   "examples": [
+    [
+     "I play tennis.",
+     "私はテニスをします。",
+     "アイ プレイ テニス"
+    ],
+    [
+     "I like music.",
+     "私は音楽が好きです。",
+     "アイ ライク ミュージック"
+    ],
+    [
+     "I study English.",
+     "私は英語を勉強します。",
+     "アイ スタディ イングリッシュ"
+    ],
+    [
+     "I live in Kumamoto.",
+     "私は熊本に住んでいます。",
+     "アイ リヴ イン クマモト"
+    ],
+    [
+     "I go to school by bus.",
+     "私はバスで学校に行きます。",
+     "アイ ゴウ トゥ スクール バイ バス"
+    ]
+   ],
+   "note": "**by** bus　バスで　　**on** Sunday　日曜日に　　**at** six　6時に"
+  },
+  {
+   "h": "「いつも」「ときどき」をつける",
+   "point": [
+    "always / often / sometimes は **動詞の前**"
+   ],
+   "examples": [
+    [
+     "I always get up at six.",
+     "私はいつも6時に起きます。",
+     "アイ オールウェイズ ゲット アップ アット シックス"
+    ],
+    [
+     "I often watch TV.",
+     "私はよくテレビを見ます。",
+     "アイ オフン ウォッチ ティーヴィー"
+    ],
+    [
+     "I sometimes cook dinner.",
+     "私はときどき夕食を作ります。",
+     "アイ サムタイムズ クック ディナー"
+    ],
+    [
+     "I play soccer on Sunday.",
+     "私は日曜日にサッカーをします。",
+     "アイ プレイ サッカー オン サンデイ"
+    ]
+   ],
+   "note": "**always** いつも　**often** よく　**sometimes** ときどき"
+  },
+  {
+   "h": "he / she のときは動詞に s",
+   "point": [
+    "he・she・it・Tom など1人のとき → 動詞に [[s]]",
+    "study → [[studies]]　go → [[goes]]　have → [[has]]"
+   ],
+   "examples": [
+    [
+     "He plays tennis.",
+     "彼はテニスをします。",
+     "ヒー プレイズ テニス"
+    ],
+    [
+     "She likes music.",
+     "彼女は音楽が好きです。",
+     "シー ライクス ミュージック"
+    ],
+    [
+     "Tom studies English.",
+     "トムは英語を勉強します。",
+     "トム スタディズ イングリッシュ"
+    ],
+    [
+     "He goes to school.",
+     "彼は学校に行きます。",
+     "ヒー ゴウズ トゥ スクール"
+    ],
+    [
+     "My mother has a car.",
+     "母は車を持っています。",
+     "マイ マザー ハズ ア カー"
+    ]
+   ]
+  },
+  {
+   "h": "「〜しない」は don't / doesn't",
+   "point": [
+    "動詞の前に [[don't]]（he / she のときは [[doesn't]]）",
+    "doesn't のあとの動詞は s をとる　× He doesn't plays."
+   ],
+   "examples": [
+    [
+     "I don't like coffee.",
+     "私はコーヒーが好きではありません。",
+     "アイ ドウント ライク コーフィー"
+    ],
+    [
+     "We don't watch TV.",
+     "私たちはテレビを見ません。",
+     "ウィー ドウント ウォッチ ティーヴィー"
+    ],
+    [
+     "He doesn't play tennis.",
+     "彼はテニスをしません。",
+     "ヒー ダズント プレイ テニス"
+    ],
+    [
+     "She doesn't have a car.",
+     "彼女は車を持っていません。",
+     "シー ダズント ハヴ ア カー"
+    ]
+   ]
+  },
+  {
+   "h": "「〜しますか？」は Do / Does を前に",
+   "point": [
+    "文のはじめに [[Do]]（he / she のときは [[Does]]）",
+    "答えは Yes, 〜 do / does.　No, 〜 don't / doesn't."
+   ],
+   "examples": [
+    [
+     "Do you like music?",
+     "あなたは音楽が好きですか。",
+     "ドゥ ユー ライク ミュージック"
+    ],
+    [
+     "― Yes, I do. / No, I don't.",
+     "はい／いいえ",
+     "イエス アイ ドゥ ／ ノー アイ ドウント"
+    ],
+    [
+     "Does she play tennis?",
+     "彼女はテニスをしますか。",
+     "ダズ シー プレイ テニス"
+    ],
+    [
+     "― Yes, she does. / No, she doesn't.",
+     "はい／いいえ",
+     "イエス シー ダズ ／ ノー シー ダズント"
+    ],
+    [
+     "Where do you live?",
+     "あなたはどこに住んでいますか。",
+     "ウェア ドゥ ユー リヴ"
+    ],
+    [
+     "― I live in Kumamoto.",
+     "熊本に住んでいます。",
+     "アイ リヴ イン クマモト"
+    ]
+   ]
+  }
  ],
  "quiz": [
-  ["I (　　) tennis.", ["am", "play", "plays", "is"], 1, "I のときは s をつけない"],
-  ["「私は音楽が好きです」", ["I am like music.", "I like music.", "I likes music.", "I is like music."], 1, "be動詞といっしょに使わない"],
-  ["「私はバスで学校に行きます」 I go to school (　　) bus.", ["on", "in", "by", "at"], 2, "乗り物で ＝ by"],
-  ["「私は日曜日にサッカーをします」 I play soccer (　　) Sunday.", ["on", "at", "in", "by"], 0, "曜日 ＝ on"],
-  ["「私はいつも6時に起きます」", ["I get up always at six.", "I always get up at six.", "Always I get up six.", "I get always up at six."], 1, "always は動詞の前"],
-  ["He (　　) tennis.", ["play", "plays", "playing", "is play"], 1, "he のときは s"],
-  ["Tom (　　) English.", ["study", "studys", "studies", "is study"], 2, "study → studies"],
-  ["My mother (　　) a car.", ["have", "haves", "has", "is have"], 2, "have → has"],
-  ["She (　　) to school.", ["go", "gos", "goes", "is go"], 2, "go → goes"],
-  ["She likes music. の意味は？", ["彼女は音楽をします。", "彼女は音楽が好きです。", "彼は音楽が好きです。", "彼女は音楽が好きでした。"], 1, "like ＝ 好きだ"],
-  ["「私はコーヒーが好きではありません」 I (　　) like coffee.", ["am not", "don't", "doesn't", "not"], 1, "I のときは don't"],
-  ["「彼はテニスをしません」 He (　　) play tennis.", ["don't", "doesn't", "isn't", "not"], 1, "he のときは doesn't"],
-  ["正しい英文は？", ["He doesn't plays tennis.", "He don't play tennis.", "He doesn't play tennis.", "He not play tennis."], 2, "doesn't のあとは s をとる"],
-  ["(　　) you like music?", ["Are", "Do", "Does", "Is"], 1, "一般動詞の疑問文 ＝ Do"],
-  ["(　　) she play tennis?", ["Do", "Does", "Is", "Are"], 1, "she のときは Does"],
-  ["Do you live in Kumamoto? ― Yes, (　　).", ["I am", "I do", "you do", "I live"], 1, "Do で聞かれたら do で答える"],
-  ["Does he have a car? ― No, (　　).", ["he doesn't", "he don't", "he isn't", "I don't"], 0, "Does で聞かれたら doesn't"],
-  ["「あなたはどこに住んでいますか」", ["Where are you live?", "Where do you live?", "Where you live?", "Do where you live?"], 1, "Where ＋ do you 〜?"],
-  ["Where does she live? ― She (　　) in Tokyo.", ["live", "lives", "living", "is live"], 1, "she のときは lives"],
-  ["I sometimes cook dinner. の意味は？", ["私はいつも夕食を作ります。", "私はよく夕食を食べます。", "私はときどき夕食を作ります。", "私は夕食を作りません。"], 2, "sometimes ＝ ときどき"]
+  [
+   "I (　　) tennis.",
+   [
+    "am",
+    "play",
+    "plays",
+    "is"
+   ],
+   1,
+   "I のときは s をつけない"
+  ],
+  [
+   "「私は音楽が好きです」",
+   [
+    "I am like music.",
+    "I like music.",
+    "I likes music.",
+    "I is like music."
+   ],
+   1,
+   "be動詞といっしょに使わない"
+  ],
+  [
+   "「私はバスで学校に行きます」 I go to school (　　) bus.",
+   [
+    "on",
+    "in",
+    "by",
+    "at"
+   ],
+   2,
+   "乗り物で ＝ by"
+  ],
+  [
+   "「私は日曜日にサッカーをします」 I play soccer (　　) Sunday.",
+   [
+    "on",
+    "at",
+    "in",
+    "by"
+   ],
+   0,
+   "曜日 ＝ on"
+  ],
+  [
+   "「私はいつも6時に起きます」",
+   [
+    "I get up always at six.",
+    "I always get up at six.",
+    "Always I get up six.",
+    "I get always up at six."
+   ],
+   1,
+   "always は動詞の前"
+  ],
+  [
+   "He (　　) tennis.",
+   [
+    "play",
+    "plays",
+    "playing",
+    "is play"
+   ],
+   1,
+   "he のときは s"
+  ],
+  [
+   "Tom (　　) English.",
+   [
+    "study",
+    "studys",
+    "studies",
+    "is study"
+   ],
+   2,
+   "study → studies"
+  ],
+  [
+   "My mother (　　) a car.",
+   [
+    "have",
+    "haves",
+    "has",
+    "is have"
+   ],
+   2,
+   "have → has"
+  ],
+  [
+   "She (　　) to school.",
+   [
+    "go",
+    "gos",
+    "goes",
+    "is go"
+   ],
+   2,
+   "go → goes"
+  ],
+  [
+   "She likes music. の意味は？",
+   [
+    "彼女は音楽をします。",
+    "彼女は音楽が好きです。",
+    "彼は音楽が好きです。",
+    "彼女は音楽が好きでした。"
+   ],
+   1,
+   "like ＝ 好きだ"
+  ],
+  [
+   "「私はコーヒーが好きではありません」 I (　　) like coffee.",
+   [
+    "am not",
+    "don't",
+    "doesn't",
+    "not"
+   ],
+   1,
+   "I のときは don't"
+  ],
+  [
+   "「彼はテニスをしません」 He (　　) play tennis.",
+   [
+    "don't",
+    "doesn't",
+    "isn't",
+    "not"
+   ],
+   1,
+   "he のときは doesn't"
+  ],
+  [
+   "正しい英文は？",
+   [
+    "He doesn't plays tennis.",
+    "He don't play tennis.",
+    "He doesn't play tennis.",
+    "He not play tennis."
+   ],
+   2,
+   "doesn't のあとは s をとる"
+  ],
+  [
+   "(　　) you like music?",
+   [
+    "Are",
+    "Do",
+    "Does",
+    "Is"
+   ],
+   1,
+   "一般動詞の疑問文 ＝ Do"
+  ],
+  [
+   "(　　) she play tennis?",
+   [
+    "Do",
+    "Does",
+    "Is",
+    "Are"
+   ],
+   1,
+   "she のときは Does"
+  ],
+  [
+   "Do you live in Kumamoto? ― Yes, (　　).",
+   [
+    "I am",
+    "I do",
+    "you do",
+    "I live"
+   ],
+   1,
+   "Do で聞かれたら do で答える"
+  ],
+  [
+   "Does he have a car? ― No, (　　).",
+   [
+    "he doesn't",
+    "he don't",
+    "he isn't",
+    "I don't"
+   ],
+   0,
+   "Does で聞かれたら doesn't"
+  ],
+  [
+   "「あなたはどこに住んでいますか」",
+   [
+    "Where are you live?",
+    "Where do you live?",
+    "Where you live?",
+    "Do where you live?"
+   ],
+   1,
+   "Where ＋ do you 〜?"
+  ],
+  [
+   "Where does she live? ― She (　　) in Tokyo.",
+   [
+    "live",
+    "lives",
+    "living",
+    "is live"
+   ],
+   1,
+   "she のときは lives"
+  ],
+  [
+   "I sometimes cook dinner. の意味は？",
+   [
+    "私はいつも夕食を作ります。",
+    "私はよく夕食を食べます。",
+    "私はときどき夕食を作ります。",
+    "私は夕食を作りません。"
+   ],
+   2,
+   "sometimes ＝ ときどき"
+  ]
  ],
  "cards": [
-  ["私はテニスをします。", "I play tennis."], ["私は熊本に住んでいます。", "I live in Kumamoto."], ["私はバスで学校に行きます。", "I go to school by bus."],
-  ["私はいつも6時に起きます。", "I always get up at six."], ["彼はテニスをします。", "He plays tennis."], ["トムは英語を勉強します。", "Tom studies English."],
-  ["母は車を持っています。", "My mother has a car."], ["私はコーヒーが好きではありません。", "I don't like coffee."], ["彼はテニスをしません。", "He doesn't play tennis."],
-  ["あなたは音楽が好きですか。", "Do you like music?"], ["彼女はテニスをしますか。", "Does she play tennis?"], ["あなたはどこに住んでいますか。", "Where do you live?"]
+  [
+   "私はテニスをします。",
+   "I play tennis."
+  ],
+  [
+   "私は熊本に住んでいます。",
+   "I live in Kumamoto."
+  ],
+  [
+   "私はバスで学校に行きます。",
+   "I go to school by bus."
+  ],
+  [
+   "私はいつも6時に起きます。",
+   "I always get up at six."
+  ],
+  [
+   "彼はテニスをします。",
+   "He plays tennis."
+  ],
+  [
+   "トムは英語を勉強します。",
+   "Tom studies English."
+  ],
+  [
+   "母は車を持っています。",
+   "My mother has a car."
+  ],
+  [
+   "私はコーヒーが好きではありません。",
+   "I don't like coffee."
+  ],
+  [
+   "彼はテニスをしません。",
+   "He doesn't play tennis."
+  ],
+  [
+   "あなたは音楽が好きですか。",
+   "Do you like music?"
+  ],
+  [
+   "彼女はテニスをしますか。",
+   "Does she play tennis?"
+  ],
+  [
+   "あなたはどこに住んでいますか。",
+   "Where do you live?"
+  ]
+ ],
+ "gamba": [
+  [
+   "爆速英文法 EA05 一般動詞(1)",
+   "https://realizefield.github.io/j-english/EA05.html"
+  ],
+  [
+   "EA06 一般動詞 否定文",
+   "https://realizefield.github.io/j-english/EA06.html"
+  ],
+  [
+   "EA07 一般動詞 疑問文",
+   "https://realizefield.github.io/j-english/EA07.html"
+  ]
  ]
 }

@@ -58,6 +58,13 @@ BRAND = "江原予備校 オリジナルテキスト"
 def color(u):
     return u.get("color") or COLORS.get(u["subject"], "#2a9d8f")
 
+def gamba_box(u, web=False):
+    g = u.get("gamba") or []
+    if not g: return ""
+    if web:
+        return '<div class="gamba"><b>GAMBAでくわしく学ぶ</b>' + "".join(f'<a href="{E(url)}" target="_blank" rel="noopener">{E(t)} →</a>' for t, url in g) + '<span>このテキストは、GAMBAで学んだあとの確認・練習用です。</span></div>'
+    return '<div class="cv-gamba"><div class="gt">GAMBAでくわしく学ぶ</div><ul>' + "".join(f"<li>{E(t)}</li>" for t, _ in g) + '</ul><p class="small">このテキストは、GAMBAで学んだあとの確認・練習用です。</p></div>'
+
 def cover_html(u):
     goals = "".join(f"<li>{md(g)}</li>" for g in u.get("goals", []))
     src = f'<div class="cv-src">{E(u["source"])}</div>' if u.get("source") else ""
@@ -65,7 +72,7 @@ def cover_html(u):
 <div class="cv-band"><span class="cv-subj">{E(u["subject"])}</span><span class="cv-series">{E(u["series"])}</span></div>
 <div class="cv-ttl"><span class="cv-no">{E(u["no"])}</span><span class="cv-main">{E(u["title"])}</span></div>
 <div class="cv-goal"><div class="gt">この回でできるようになること</div><ol>{goals}</ol></div>
-<div class="cv-goal"><div class="gt">すすめ方</div><p>① ポイントと例文をながめる → ② 声に出して読む・<span class="red">赤い字</span>を赤シートでかくして言ってみる → ③ 4択テスト → ④ 一問一答で仕上げ</p>
+{gamba_box(u)}<div class="cv-goal"><div class="gt">すすめ方</div><p>⓪ GAMBAでくわしく学ぶ → ① ポイントと例文をながめる → ② 声に出して読む・<span class="red">赤い字</span>を赤シートでかくして言ってみる → ③ 4択テスト → ④ 一問一答で仕上げ</p>
 <p class="small">説明は短くしてあります。全部わからなくても大丈夫。くり返すうちに形が見えてきます。</p></div>
 <div class="cv-foot"><div class="cv-name">名前　＿＿＿＿＿＿＿＿＿＿＿＿＿＿</div>{src}<div class="cv-copy">© 江原予備校</div></div></section>'''
 
@@ -117,6 +124,7 @@ def build_web(u):
 <style>{css}</style></head><body>
 <header class="top"><div class="series">{E(u["series"])}</div><h1>{E(u["no"])}　{E(u["title"])}</h1>
 <a class="dl" href="{pdf}" download>PDFをダウンロード</a></header>
+{gamba_box(u, True)}
 <nav class="tabs"><button data-t="learn" class="on">① 解説</button><button data-t="quiz">② テスト</button><button data-t="cards">③ カード</button><button data-t="sheet">④ 赤シート</button></nav>
 <main>
 <section id="learn" class="pane on">{secs}<button class="next" data-go="quiz">ミニテストへ進む →</button></section>
