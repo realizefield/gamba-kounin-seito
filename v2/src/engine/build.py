@@ -49,25 +49,60 @@ def quiz_html(items):
         out.append(f'<div class="q"><div class="qn">{i}</div><div class="qb"><div class="qt">{md(q)}</div><div class="opts">{o}</div></div><div class="ans">（　　）</div></div>')
     return "".join(out)
 
-def build_print(u):
-    css = (HERE / "print.css").read_text(encoding="utf8")
+import base64
+LOGO = "data:image/png;base64," + base64.b64encode((HERE / "logo.png").read_bytes()).decode()
+COLORS = {"英語": "#2a9d8f", "公共（政経）": "#d9622b", "数学": "#3a6fc4", "国語": "#b5446e", "歴史": "#8a6d1f", "地理": "#4f8a3a", "科学と人間生活": "#5a5fc0"}
+FONTS = '<link rel="stylesheet" href="../fonts/400.css"><link rel="stylesheet" href="../fonts/700.css">'
+BRAND = "江原予備校 オリジナルテキスト"
+
+def color(u):
+    return u.get("color") or COLORS.get(u["subject"], "#2a9d8f")
+
+def cover_html(u):
     goals = "".join(f"<li>{md(g)}</li>" for g in u.get("goals", []))
-    src = f'<p class="small" style="position:absolute;bottom:24mm;left:6mm">{E(u["source"])}</p>' if u.get("source") else ''
-    cover = f'''<section class="cover"><div class="cv-top">江原予備校 GAMBA 高認通信講座</div>
-<div class="cv-sub">{E(u["series"])}</div><div class="cv-ttl">{E(u["no"])}<br><span>{E(u["title"])}</span></div>
+    src = f'<div class="cv-src">{E(u["source"])}</div>' if u.get("source") else ""
+    return f'''<section class="cover" style="--c:{color(u)}"><div class="cv-head"><img class="cv-logo" src="{LOGO}" alt=""><div><div class="cv-brand">{BRAND}</div><div class="cv-course">高卒認定試験（高認）対策　GAMBA 高認通信講座</div></div></div>
+<div class="cv-band"><span class="cv-subj">{E(u["subject"])}</span><span class="cv-series">{E(u["series"])}</span></div>
+<div class="cv-ttl"><span class="cv-no">{E(u["no"])}</span><span class="cv-main">{E(u["title"])}</span></div>
 <div class="cv-goal"><div class="gt">この回でできるようになること</div><ol>{goals}</ol></div>
-<div class="cv-goal"><div class="gt">すすめ方</div><p>① ポイントと表をながめる → ② <span class="red">赤い字</span>を赤シートでかくして言ってみる → ③ ミニテスト → ④ 一問一答で仕上げ</p>
-<p class="small">説明は短くしてあります。全部覚えなくても大丈夫。赤い字だけでも覚えれば点になります。</p></div>
-{src}<div class="cv-name">名前　＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿</div></section>'''
-    body = '<section class="flow">' + "".join(section_html(i, s) for i, s in enumerate(u["sections"], 1)) + "</section>"
+<div class="cv-goal"><div class="gt">すすめ方</div><p>① ポイントと例文をながめる → ② 声に出して読む・<span class="red">赤い字</span>を赤シートでかくして言ってみる → ③ 4択テスト → ④ 一問一答で仕上げ</p>
+<p class="small">説明は短くしてあります。全部わからなくても大丈夫。くり返すうちに形が見えてきます。</p></div>
+<div class="cv-foot"><div class="cv-name">名前　＿＿＿＿＿＿＿＿＿＿＿＿＿＿</div>{src}<div class="cv-copy">© 江原予備校</div></div></section>'''
+
+def unit_body(u):
+    body = cover_html(u)
+    body += '<section class="flow">' + "".join(section_html(i, s) for i, s in enumerate(u["sections"], 1)) + "</section>"
     body += f'<section class="flow brk"><h2 class="pr">ミニテスト　4択</h2><p class="lead">正しいものを ア〜エ から1つ選びましょう。<span class="score">　　／{len(u["quiz"])}</span></p>{quiz_html(u["quiz"])}</section>'
     if u.get("cards"):
         rows = "".join(f'<tr><td class="cn">{i}</td><td>{md(f)}</td><td class="red cb">{md(b)}</td></tr>' for i, (f, b) in enumerate(u["cards"], 1))
         body += f'<section class="flow brk"><h2 class="pr">重要事項まとめ　一問一答</h2><p class="lead">右の<span class="red">赤い答え</span>を赤シートでかくして、言えるかためしましょう。</p><table class="qa">{rows}</table></section>'
     arows = "".join(f'<tr><td class="an">{i}</td><td class="ak">{KANA[a]}</td><td>{md(opts[a])}</td><td class="ah">{md(h)}</td></tr>' for i, (q, opts, a, h) in enumerate(u["quiz"], 1))
     body += f'<section class="flow brk"><h2 class="pr">ミニテストの答えとヒント</h2><table class="atab">{arows}</table><p class="lead end">まちがえた問題は、解説のページにもどって<span class="red">赤い字</span>を見直しましょう。</p></section>'
-    fonts = '<link rel="stylesheet" href="../fonts/400.css"><link rel="stylesheet" href="../fonts/700.css">'
-    return f'<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>{E(u["series"])} {E(u["no"])} {E(u["title"])}</title>{fonts}<style>{css}</style></head><body>{cover}{body}</body></html>'
+    return body
+
+def doc(title, body):
+    css = (HERE / "print.css").read_text(encoding="utf8")
+    return f'<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>{E(title)}</title>{FONTS}<style>{css}</style></head><body>{body}</body></html>'
+
+def build_print(u):
+    return doc(f'{BRAND}｜{u["subject"]} {u["no"]} {u["title"]}', unit_body(u))
+
+def build_book(subject, units, pages):
+    """科目ごとの1冊。pages[i] = 各回のページ数（表紙1p＋目次1p のあとから通しで数える）"""
+    global UID
+    c = color(units[0]); start = 3; toc = ""
+    for u, n in zip(units, pages):
+        toc += f'<tr><td class="tno">{E(u["no"])}</td><td class="tt">{E(u["title"])}</td><td class="tp">{start}</td></tr>'
+        start += n
+    cover = f'''<section class="cover book" style="--c:{c}"><div class="cv-head"><img class="cv-logo" src="{LOGO}" alt=""><div><div class="cv-brand">{BRAND}</div><div class="cv-course">高卒認定試験（高認）対策　GAMBA 高認通信講座</div></div></div>
+<div class="cv-band big"><span class="cv-subj">{E(subject)}</span></div><div class="cv-ttl"><span class="cv-main">{E(units[0]["series"])}</span></div>
+<div class="cv-goal"><div class="gt">このテキストの使い方</div><p>1回ずつ「ポイント → 例文・表 → 4択テスト → 一問一答」の順に進みます。<br><span class="red">赤い字</span>は赤シートでかくして覚えましょう。web版ではテスト・フラッシュカード・赤シートが使えます。</p></div>
+<div class="cv-foot"><div class="cv-name">名前　＿＿＿＿＿＿＿＿＿＿＿＿＿＿</div><div class="cv-copy">© 江原予備校</div></div></section>
+<section class="flow toc" style="--c:{c}"><h2 class="pr">もくじ</h2><table class="toct">{toc}</table></section>'''
+    bodies = ""
+    for u in units:
+        UID = u["id"]; bodies += unit_body(u)
+    return doc(f'{BRAND}｜{subject} {units[0]["series"]}', cover + bodies)
 
 def build_web(u):
     css = (HERE / "web.css").read_text(encoding="utf8")
