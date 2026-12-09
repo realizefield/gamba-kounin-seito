@@ -44,12 +44,13 @@ def quiz_html(items):
 def build_print(u):
     css = (HERE / "print.css").read_text(encoding="utf8")
     goals = "".join(f"<li>{md(g)}</li>" for g in u.get("goals", []))
+    src = f'<p class="small" style="position:absolute;bottom:24mm;left:6mm">{E(u["source"])}</p>' if u.get("source") else ''
     cover = f'''<section class="cover"><div class="cv-top">江原予備校 GAMBA 高認通信講座</div>
 <div class="cv-sub">{E(u["series"])}</div><div class="cv-ttl">{E(u["no"])}<br><span>{E(u["title"])}</span></div>
 <div class="cv-goal"><div class="gt">この回でできるようになること</div><ol>{goals}</ol></div>
 <div class="cv-goal"><div class="gt">すすめ方</div><p>① ポイントと表をながめる → ② <span class="red">赤い字</span>を赤シートでかくして言ってみる → ③ ミニテスト → ④ 一問一答で仕上げ</p>
 <p class="small">説明は短くしてあります。全部覚えなくても大丈夫。赤い字だけでも覚えれば点になります。</p></div>
-<div class="cv-name">名前　＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿</div></section>'''
+{src}<div class="cv-name">名前　＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿</div></section>'''
     body = '<section class="flow">' + "".join(section_html(i, s) for i, s in enumerate(u["sections"], 1)) + "</section>"
     body += f'<section class="flow brk"><h2 class="pr">ミニテスト　4択</h2><p class="lead">正しいものを ア〜エ から1つ選びましょう。<span class="score">　　／{len(u["quiz"])}</span></p>{quiz_html(u["quiz"])}</section>'
     if u.get("cards"):
@@ -80,7 +81,7 @@ def build_web(u):
 <section id="cards" class="pane"><div class="cbar"><span id="cprog"></span><label><input type="checkbox" id="conly"> まだの カードだけ</label></div><div id="cbox"></div></section>
 <section id="sheet" class="pane"><div class="sbar"><button id="hideall">全部かくす</button><button id="showall">全部見せる</button><span class="tip">赤い字をタップすると1つずつ開きます</span></div><div class="sheet">{secs}</div></section>
 </main>
-<footer class="foot">江原予備校 GAMBA 高認通信講座</footer>
+<footer class="foot">江原予備校 GAMBA 高認通信講座{"<br>"+E(u["source"]) if u.get("source") else ""}</footer>
 <script>const UNIT={json.dumps(data, ensure_ascii=False)};</script><script>{js}</script></body></html>'''
 
 if __name__ == "__main__":
