@@ -1,0 +1,44 @@
+{
+ "id": "eng-05-meirei-can", "subject": "英語", "series": "高認 中学英語やりなおし", "no": "第5章", "title": "命令文と can",
+ "gamba": [["爆速英文法 EA13 命令文", "https://realizefield.github.io/j-english/EA13.html"], ["EA16 助動詞 can", "https://realizefield.github.io/j-english/EA16.html"]],
+ "goals": ["「〜しなさい」「〜しないで」「〜しよう」が言える", "can で「〜できる」が言える", "Can I 〜? / Can you 〜? が使える"],
+ "sections": [
+  {"h": "命令文「〜しなさい」は動詞から", "point": ["主語を言わずに、動詞の[[もとの形]]から始める", "be動詞なら [[Be]] 〜."], "extitle": "例文まとめ",
+   "examples": [["Open the window.", "窓を開けなさい。", "オウプン ザ ウィンドウ"], ["Sit down, please.", "すわってください。", "シット ダウン プリーズ"], ["Please help me.", "手伝ってください。", "プリーズ ヘルプ ミー"], ["Be quiet.", "静かにしなさい。", "ビー クワイエット"]],
+   "note": "please をつけると、ていねいになる。"},
+  {"h": "「〜しないで」と「〜しよう」", "point": ["〜しないで ＝ [[Don't]] ＋ 動詞", "〜しよう ＝ [[Let's]] ＋ 動詞"],
+   "examples": [["Don't run here.", "ここで走ってはいけません。", "ドウント ラン ヒア"], ["Don't be late.", "遅れないで。", "ドウント ビー レイト"], ["Let's go to the park.", "公園に行きましょう。", "レッツ ゴウ トゥ ザ パーク"], ["Let's eat lunch.", "お昼を食べよう。", "レッツ イート ランチ"]]},
+  {"h": "can「〜できる」", "point": ["[[can]] ＋ 動詞のもとの形", "he / she でも can のあとに s はつけない　× He can plays."],
+   "examples": [["I can swim.", "私は泳げます。", "アイ キャン スウィム"], ["She can play the piano.", "彼女はピアノがひけます。", "シー キャン プレイ ザ ピアノウ"], ["He can speak English.", "彼は英語が話せます。", "ヒー キャン スピーク イングリッシュ"], ["I can't drive a car.", "私は車を運転できません。", "アイ キャント ドライヴ ア カー"]],
+   "note": "できない ＝ **can't**（cannot）"},
+  {"h": "Can 〜? の疑問文", "point": ["[[Can]] を前に出す。答えも can で", "Can I 〜? ＝ 〜してもいいですか　Can you 〜? ＝ 〜してくれますか"],
+   "examples": [["Can you swim?", "あなたは泳げますか。", "キャン ユー スウィム"], ["― Yes, I can. / No, I can't.", "はい／いいえ", "イエス アイ キャン ／ ノー アイ キャント"], ["Can I use your pen?", "ペンを使ってもいいですか。", "キャン アイ ユーズ ユア ペン"], ["― Sure.", "いいですよ。", "シュア"], ["Can you help me?", "手伝ってくれますか。", "キャン ユー ヘルプ ミー"], ["― OK.", "いいですよ。", "オウケイ"]]}
+ ],
+ "quiz": [
+  ["「窓を開けなさい」", ["You open the window.", "Open the window.", "Opens the window.", "Opening the window."], 1, "動詞のもとの形から"],
+  ["「静かにしなさい」 (　　) quiet.", ["Are", "Is", "Be", "Do"], 2, "be動詞の命令文 ＝ Be"],
+  ["「ここで走ってはいけません」 (　　) run here.", ["Not", "Don't", "Doesn't", "No"], 1, "〜しないで ＝ Don't"],
+  ["「公園に行きましょう」 (　　) go to the park.", ["Let's", "Let", "Do", "Please"], 0, "〜しよう ＝ Let's"],
+  ["Sit down, please. の意味は？", ["すわりましょう。", "すわってください。", "すわってはいけません。", "すわれますか。"], 1, "please ＝ ていねい"],
+  ["「遅れないで」", ["Don't late.", "Don't be late.", "Not be late.", "Be not late."], 1, "Don't ＋ be"],
+  ["Let's eat lunch. の答えとして自然なのは？", ["Yes, let's.", "Yes, I can.", "Yes, I do.", "Yes, it is."], 0, "Let's 〜 には Yes, let's."],
+  ["I can (　　).", ["swim", "swims", "swimming", "to swim"], 0, "can ＋ もとの形"],
+  ["She can (　　) the piano.", ["plays", "play", "playing", "played"], 1, "she でも s をつけない"],
+  ["「彼は英語が話せます」", ["He can speaks English.", "He cans speak English.", "He can speak English.", "He is can speak English."], 2, "can ＋ speak"],
+  ["「私は車を運転できません」", ["I don't can drive a car.", "I can't drive a car.", "I can drive not a car.", "I not can drive a car."], 1, "できない ＝ can't"],
+  ["(　　) you swim?", ["Do", "Are", "Can", "Is"], 2, "「泳げますか」 ＝ Can you"],
+  ["Can you swim? ― Yes, (　　).", ["I do", "I am", "I can", "you can"], 2, "can で答える"],
+  ["Can she cook? ― No, (　　).", ["she can't", "she doesn't", "she isn't", "I can't"], 0, "can't で答える"],
+  ["Can I use your pen? の意味は？", ["ペンを使えますか。", "ペンを使ってもいいですか。", "ペンを使ってください。", "ペンを使いましょう。"], 1, "Can I 〜? ＝ してもいい？"],
+  ["Can you help me? の意味は？", ["手伝ってくれますか。", "手伝いましょう。", "手伝ってはいけません。", "手伝えません。"], 0, "Can you 〜? ＝ してくれる？"],
+  ["Can I open the window? の答えとして自然なのは？", ["Sure.", "I'm fine.", "By bus.", "It is seven."], 0, "許可 ＝ Sure. / OK."],
+  ["「お昼を食べよう」", ["Let's eat lunch.", "Let's eats lunch.", "Let eat lunch.", "Let's eating lunch."], 0, "Let's ＋ もとの形"],
+  ["Don't use your phone here. の意味は？", ["ここで電話を使いましょう。", "ここで電話を使ってはいけません。", "ここで電話を使えます。", "ここで電話を使ってください。"], 1, "Don't ＝ 〜しないで"],
+  ["正しい英文は？", ["Tom can runs fast.", "Tom can run fast.", "Tom cans run fast.", "Tom can running fast."], 1, "can ＋ もとの形"]
+ ],
+ "cards": [
+  ["窓を開けなさい。", "Open the window."], ["すわってください。", "Sit down, please."], ["静かにしなさい。", "Be quiet."], ["ここで走ってはいけません。", "Don't run here."],
+  ["公園に行きましょう。", "Let's go to the park."], ["私は泳げます。", "I can swim."], ["彼女はピアノがひけます。", "She can play the piano."], ["私は車を運転できません。", "I can't drive a car."],
+  ["あなたは泳げますか。", "Can you swim?"], ["ペンを使ってもいいですか。", "Can I use your pen?"], ["手伝ってくれますか。", "Can you help me?"], ["遅れないで。", "Don't be late."]
+ ]
+}
