@@ -1,0 +1,43 @@
+{
+ "id": "eng-06-there", "subject": "英語", "series": "高認 中学英語やりなおし", "no": "第6章", "title": "There is / There are",
+ "gamba": [["爆速英文法 EA17 There is / There are", "https://realizefield.github.io/j-english/EA17.html"], ["EA18 many / much / a few / a little", "https://realizefield.github.io/j-english/EA18.html"]],
+ "goals": ["「〜があります・います」を英語で言える", "is と are を使い分けられる", "否定文・疑問文と How many が使える"],
+ "sections": [
+  {"h": "「〜がある・いる」＝ There is / There are", "point": ["1つ・1人 → [[There is]] 〜.", "2つ以上 → [[There are]] 〜."], "extitle": "例文まとめ",
+   "examples": [["There is a cat under the table.", "テーブルの下にねこがいます。", "ゼア イズ ア キャット アンダー ザ テイブル"], ["There is a park near my house.", "私の家の近くに公園があります。", "ゼア イズ ア パーク ニア マイ ハウス"], ["There are two books on the desk.", "机の上に本が2冊あります。", "ゼア アー トゥー ブックス オン ザ デスク"], ["There are many people in the room.", "部屋にたくさんの人がいます。", "ゼア アー メニー ピープル イン ザ ルーム"]],
+   "note": "場所のことば　**on** 〜の上に　**under** 〜の下に　**in** 〜の中に　**near** 〜の近くに"},
+  {"h": "否定文と疑問文", "point": ["否定文 ＝ There is [[not]] 〜. / There aren't 〜.", "疑問文 ＝ [[Is there]] 〜? / [[Are there]] 〜?"],
+   "examples": [["There isn't a TV in my room.", "私の部屋にはテレビがありません。", "ゼア イズント ア ティーヴィー イン マイ ルーム"], ["There aren't any eggs.", "卵が1つもありません。", "ゼア アーント エニー エッグズ"], ["Is there a bank near here?", "この近くに銀行はありますか。", "イズ ゼア ア バンク ニア ヒア"], ["― Yes, there is. / No, there isn't.", "はい／いいえ", "イエス ゼア イズ ／ ノー ゼア イズント"]]},
+  {"h": "How many 〜 are there?", "point": ["いくつありますか ＝ How many ＋ 複数の名詞 ＋ [[are there]] 〜?"],
+   "examples": [["How many students are there in your class?", "あなたのクラスには生徒が何人いますか。", "ハウ メニー スチューデンツ アー ゼア イン ユア クラス"], ["― There are thirty students.", "30人います。", "ゼア アー サーティ スチューデンツ"]]},
+  {"h": "たくさん・少し", "rows": [["数えられる（books など）", "たくさん [[many]]　少し [[a few]]"], ["数えられない（water など）", "たくさん [[much]]　少し [[a little]]"], ["どちらにも", "a lot of（たくさんの）"]]}
+ ],
+ "quiz": [
+  ["There (　　) a cat under the table.", ["is", "are", "am", "be"], 0, "1ぴき → is"],
+  ["There (　　) two books on the desk.", ["is", "are", "am", "be"], 1, "2冊 → are"],
+  ["There (　　) many people in the room.", ["is", "are", "am", "has"], 1, "many people（複数）→ are"],
+  ["「私の家の近くに公園があります」", ["There is a park near my house.", "There are a park near my house.", "A park is there near my house.", "There has a park near my house."], 0, "1つ → There is"],
+  ["「テーブルの下に」 (　　) the table", ["on", "under", "in", "near"], 1, "下 ＝ under"],
+  ["「机の上に」 (　　) the desk", ["on", "under", "in", "at"], 0, "上 ＝ on"],
+  ["「私の部屋にはテレビがありません」", ["There isn't a TV in my room.", "There aren't a TV in my room.", "There not is a TV in my room.", "There don't a TV in my room."], 0, "is not → isn't"],
+  ["There (　　) any eggs.（卵が1つもない）", ["isn't", "aren't", "don't", "doesn't"], 1, "eggs（複数）→ aren't"],
+  ["(　　) there a bank near here?", ["Is", "Are", "Do", "Does"], 0, "a bank（1つ）→ Is there"],
+  ["(　　) there any shops near here?", ["Is", "Are", "Do", "Have"], 1, "shops（複数）→ Are there"],
+  ["Is there a bank near here? ― Yes, (　　).", ["there is", "it is", "there are", "I do"], 0, "there is で答える"],
+  ["Are there any cats? ― No, (　　).", ["there isn't", "there aren't", "they don't", "it isn't"], 1, "there aren't で答える"],
+  ["How many students (　　) in your class?", ["is there", "are there", "there are", "do there"], 1, "How many ＋ 名詞 ＋ are there"],
+  ["How many students are there? の答えは？", ["There are thirty students.", "Yes, there are.", "They are students.", "I have thirty."], 0, "数を答える"],
+  ["I have (　　) books.（たくさんの本）", ["much", "many", "a little", "little"], 1, "数えられる → many"],
+  ["I don't have (　　) money.（あまりお金がない）", ["many", "much", "a few", "few"], 1, "数えられない → much"],
+  ["I have (　　) friends in Tokyo.（東京に少し友だちがいる）", ["a few", "a little", "much", "little"], 0, "数えられる少し → a few"],
+  ["There is (　　) water in the glass.（少し水がある）", ["a few", "a little", "many", "few"], 1, "数えられない少し → a little"],
+  ["There is a park near my house. の意味は？", ["私の家は公園の近くです。", "私の家の近くに公園があります。", "公園に私の家があります。", "私の家に公園があります。"], 1, "There is ＝ 〜がある"],
+  ["There are many people in the room. の意味は？", ["部屋に何人かいます。", "部屋にたくさんの人がいます。", "部屋は人気があります。", "部屋に人はいません。"], 1, "many ＝ たくさんの"]
+ ],
+ "cards": [
+  ["テーブルの下にねこがいます。", "There is a cat under the table."], ["私の家の近くに公園があります。", "There is a park near my house."], ["机の上に本が2冊あります。", "There are two books on the desk."],
+  ["部屋にたくさんの人がいます。", "There are many people in the room."], ["私の部屋にはテレビがありません。", "There isn't a TV in my room."], ["この近くに銀行はありますか。", "Is there a bank near here?"],
+  ["― はい、あります。", "Yes, there is."], ["クラスに生徒は何人いますか。", "How many students are there in your class?"], ["たくさん（数えられる）", "many"],
+  ["たくさん（数えられない）", "much"], ["少し（数えられる）", "a few"], ["少し（数えられない）", "a little"]
+ ]
+}
