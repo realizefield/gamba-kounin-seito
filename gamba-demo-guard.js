@@ -12,6 +12,8 @@
   'use strict';
   if (window.__GAMBA_GUARD__) return;
   window.__GAMBA_GUARD__ = true;
+  // 本科の合言葉の入口（gamba-gate.js）を読み込みます。合言葉が不要なときは、何もしません。
+  try { if (!window.__GAMBA_GATE__) { var gs = document.createElement('script'); gs.src = 'https://realizefield.github.io/gamba-kounin-seito/gamba-gate.js'; (document.head || document.documentElement).appendChild(gs); } } catch (e) {}
 
   var DEMO = false;
   try { DEMO = !!parseInt(localStorage.getItem('gamba_demo_start'), 10); } catch (e) {}

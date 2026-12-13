@@ -13,6 +13,8 @@
  * ============================================================ */
 (function () {
   'use strict';
+  // 本科の合言葉の入口（gamba-gate.js）を読み込みます。合言葉が不要なときは、何もしません。
+  try { if (!window.__GAMBA_GATE__) { var gs = document.createElement('script'); gs.src = 'https://realizefield.github.io/gamba-kounin-seito/gamba-gate.js'; (document.head || document.documentElement).appendChild(gs); } } catch (e) {}
 
   if (window.__GAMBA_AI__) return;   // 二重読み込み防止
   window.__GAMBA_AI__ = true;
