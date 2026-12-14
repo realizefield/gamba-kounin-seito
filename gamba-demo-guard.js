@@ -25,7 +25,8 @@
   var TRIAL_DAYS = 7;
   var START = 0;
   try { START = parseInt(localStorage.getItem('gamba_demo_start'), 10) || 0; } catch (e) {}
-  if (START && Date.now() > START + TRIAL_DAYS * 24 * 60 * 60 * 1000) {
+  var ON_ENTRANCE = location.pathname.indexOf('/gamba-kounin-demo/') === 0;
+  if (START && !ON_ENTRANCE && Date.now() > START + TRIAL_DAYS * 24 * 60 * 60 * 1000) {
     location.replace('https://realizefield.github.io/gamba-kounin-demo/gamba-kounin-demo.html?from=expired');
     return;
   }
@@ -42,6 +43,64 @@
 
   // 1) 止める対象のページを直接開いたとき
   if (blocked(location)) { location.replace(ENTRANCE); return; }
+
+  // 3日目・7日目（最終日）のごあいさつ：その日に最初に開いたページで1回だけ出します
+  (function () {
+    if (!START) return;
+    var day = Math.floor((Date.now() - START) / (24 * 60 * 60 * 1000)) + 1;
+    var stage = day > TRIAL_DAYS ? 0 : (day === TRIAL_DAYS ? 7 : (day >= 3 ? 3 : 0));
+    if (!stage) return;
+    var flag = 'gamba_demo_msg' + stage;
+    try { if (localStorage.getItem(flag)) return; } catch (e) { return; }
+    var APPLY = 'https://kouninbegin.com/#apply';
+    var LINE = 'https://line.me/R/ti/p/@735itfta';
+    var TEL = 'tel:0963826761';
+    var FEEDBACK = 'https://realizefield.github.io/gamba-kounin-demo/gamba-kounin-demo.html#feedback';
+    var title, body;
+    if (stage === 3) {
+      title = '体験3日目です。お試しいただいて、いかがですか。';
+      body = '<p>GAMBAをお使いいただき、ありがとうございます。「ここがわかりにくい」「こんな教材がほしい」など、ご意見をいただければ、できるだけ早く改善して、使いやすくしていきます。</p>' +
+             '<p>使ってみたいと思われた方は、こちらからお申し込みください。</p>' +
+             '<p>もう少し話を聞きたい方は、LINEでお気軽にお問い合わせください。お電話（096-382-6761）でもかまいません。</p>';
+    } else {
+      title = '体験は、今日が最終日です。';
+      body = '<p>7日間、GAMBAをお試しいただき、ありがとうございます。今日を過ぎると、体験版は開けなくなります。</p>' +
+             '<p>続けてみたいと思われた方は、今日のうちにお申し込みいただければ、続きの単元からそのまま学習を続けられます。これまでの進み具合の記録も残ります。</p>' +
+             '<p>料金のこと、続けられるかどうか、どの科目から始めるかなど、迷っていることがあれば、LINEかお電話で、野田が直接お答えします。申し込む前のご相談だけでも大歓迎です。</p>';
+    }
+    function btn(href, label, bg, fg, blank) {
+      return '<a href="' + href + '"' + (blank ? ' target="_blank" rel="noopener"' : '') +
+        ' style="display:block;text-align:center;text-decoration:none;font-weight:700;font-size:15px;padding:12px;border-radius:999px;margin-top:8px;background:' + bg + ';color:' + fg + ';">' + label + '</a>';
+    }
+    function show() {
+      if (document.getElementById('gamba-demo-msg')) return;
+      try { localStorage.setItem(flag, String(Date.now())); } catch (e) {}
+      var wrap = document.createElement('div');
+      wrap.id = 'gamba-demo-msg';
+      wrap.setAttribute('style', 'position:fixed;inset:0;z-index:2147483646;background:rgba(15,23,42,.55);display:flex;align-items:center;justify-content:center;padding:16px;font-family:"Hiragino Sans","Noto Sans JP",sans-serif;');
+      wrap.innerHTML =
+        '<div role="dialog" aria-modal="true" style="background:#fff;max-width:440px;width:100%;max-height:calc(100vh - 32px);overflow:auto;border-radius:16px;padding:22px 20px 16px;color:#1f2937;box-shadow:0 10px 30px rgba(0,0,0,.2);">' +
+          '<div style="font-size:12px;color:#2B5797;font-weight:700;letter-spacing:.08em;">GAMBA 7日間無料体験</div>' +
+          '<h2 style="font-size:18px;line-height:1.6;margin:6px 0 10px;">' + title + '</h2>' +
+          '<div style="font-size:14.5px;line-height:1.9;">' + body + '</div>' +
+          btn(APPLY, '本科に申し込む', '#ff8f00', '#fff', true) +
+          btn(LINE, '💬 LINEで相談する', '#06c755', '#fff', true) +
+          btn(TEL, '📞 電話する（096-382-6761）', '#e8f1ff', '#123a73', false) +
+          (stage === 3 ? btn(FEEDBACK, '✏️ ご意見を書く', '#f1f5f9', '#334155', false) : '') +
+          '<button type="button" id="gamba-demo-msg-close" style="display:block;width:100%;margin-top:10px;padding:10px;border:none;background:none;color:#64748b;font-size:14px;cursor:pointer;">閉じる</button>' +
+        '</div>';
+      document.body.appendChild(wrap);
+      function close() { wrap.remove(); }
+      document.getElementById('gamba-demo-msg-close').addEventListener('click', close);
+      wrap.addEventListener('click', function (e) { if (e.target === wrap) close(); });
+      var fb = wrap.querySelector('a[href="' + FEEDBACK + '"]');
+      if (fb && ON_ENTRANCE) {
+        fb.addEventListener('click', function (e) { e.preventDefault(); close(); var t = document.getElementById('feedback'); if (t) t.scrollIntoView({ behavior: 'smooth' }); });
+      }
+    }
+    if (document.body) setTimeout(show, 800);
+    else document.addEventListener('DOMContentLoaded', function () { setTimeout(show, 800); });
+  })();
 
   // 2) 止める対象へ進むボタン・リンクを押したとき
   document.addEventListener('click', function (ev) {
