@@ -48,7 +48,7 @@
   (function () {
     if (!START) return;
     var day = Math.floor((Date.now() - START) / (24 * 60 * 60 * 1000)) + 1;
-    var stage = day > TRIAL_DAYS ? 0 : (day === TRIAL_DAYS ? 7 : (day >= 3 ? 3 : 0));
+    var stage = day > TRIAL_DAYS ? 0 : (day === TRIAL_DAYS ? 7 : (day >= 3 ? 3 : 1));
     if (!stage) return;
     var flag = 'gamba_demo_msg' + stage;
     try { if (localStorage.getItem(flag)) return; } catch (e) { return; }
@@ -57,7 +57,18 @@
     var TEL = 'tel:0963826761';
     var FEEDBACK = 'https://realizefield.github.io/gamba-kounin-demo/gamba-kounin-demo.html#feedback';
     var title, body;
-    if (stage === 3) {
+    if (stage === 1) {
+      title = 'ようこそ、GAMBAの7日間無料体験へ。';
+      body = '<p>お申し込みいただき、ありがとうございます。今日から7日間、高卒認定試験の受験科目の教材を、それぞれ前半ぶんお試しいただけます。</p>' +
+             '<p style="font-weight:700;margin:12px 0 4px;">使い方</p>' +
+             '<ul style="margin:0;padding-left:1.2em;">' +
+             '<li>下の科目をタップして、「▶ ここから始める」を押してください。</li>' +
+             '<li>単元は「解説 → 練習 → 確認」の順に進みます。気になる科目から、好きな順番でどうぞ。</li>' +
+             '<li>わからないところは、画面の右下のボタンからAIに質問できます（体験中は合計5回まで）。</li>' +
+             '<li>進み具合は、このブラウザに記録されます。続けるときは、同じスマホ・パソコンの同じブラウザで開いてください。</li>' +
+             '</ul>' +
+             '<p style="margin-top:12px;">困ったことがあれば、LINEかお電話（096-382-6761）で、いつでもご相談ください。</p>';
+    } else if (stage === 3) {
       title = '体験3日目です。お試しいただいて、いかがですか。';
       body = '<p>GAMBAをお使いいただき、ありがとうございます。「ここがわかりにくい」「こんな教材がほしい」など、ご意見をいただければ、できるだけ早く改善して、使いやすくしていきます。</p>' +
              '<p>使ってみたいと思われた方は、こちらからお申し込みください。</p>' +
@@ -83,15 +94,17 @@
           '<div style="font-size:12px;color:#2B5797;font-weight:700;letter-spacing:.08em;">GAMBA 7日間無料体験</div>' +
           '<h2 style="font-size:18px;line-height:1.6;margin:6px 0 10px;">' + title + '</h2>' +
           '<div style="font-size:14.5px;line-height:1.9;">' + body + '</div>' +
-          btn(APPLY, '本科に申し込む', '#ff8f00', '#fff', true) +
-          btn(LINE, '💬 LINEで相談する', '#06c755', '#fff', true) +
-          btn(TEL, '📞 電話する（096-382-6761）', '#e8f1ff', '#123a73', false) +
+          (stage === 1 ? '<button type="button" class="gamba-demo-msg-x" style="display:block;width:100%;margin-top:12px;font-weight:700;font-size:15px;padding:12px;border:none;border-radius:999px;background:#2B5797;color:#fff;cursor:pointer;">はじめる</button>' + btn(LINE, '💬 LINEで相談する', '#06c755', '#fff', true)
+           : btn(APPLY, '本科に申し込む', '#ff8f00', '#fff', true) +
+             btn(LINE, '💬 LINEで相談する', '#06c755', '#fff', true) +
+             btn(TEL, '📞 電話する（096-382-6761）', '#e8f1ff', '#123a73', false)) +
           (stage === 3 ? btn(FEEDBACK, '✏️ ご意見を書く', '#f1f5f9', '#334155', false) : '') +
-          '<button type="button" id="gamba-demo-msg-close" style="display:block;width:100%;margin-top:10px;padding:10px;border:none;background:none;color:#64748b;font-size:14px;cursor:pointer;">閉じる</button>' +
+          (stage === 1 ? '' : '<button type="button" id="gamba-demo-msg-close" style="display:block;width:100%;margin-top:10px;padding:10px;border:none;background:none;color:#64748b;font-size:14px;cursor:pointer;">閉じる</button>') +
         '</div>';
       document.body.appendChild(wrap);
       function close() { wrap.remove(); }
-      document.getElementById('gamba-demo-msg-close').addEventListener('click', close);
+      var xs = wrap.querySelectorAll('#gamba-demo-msg-close, .gamba-demo-msg-x');
+      for (var i = 0; i < xs.length; i++) xs[i].addEventListener('click', close);
       wrap.addEventListener('click', function (e) { if (e.target === wrap) close(); });
       var fb = wrap.querySelector('a[href="' + FEEDBACK + '"]');
       if (fb && ON_ENTRANCE) {
