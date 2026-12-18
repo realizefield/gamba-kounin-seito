@@ -117,6 +117,10 @@ try{localStorage.removeItem('gamba_demo_start');localStorage.removeItem('gamba_d
   .c-kagaku .card-category { background: var(--green); color: white; }
   .c-kagaku .unit-tag { background: var(--green-light); color: var(--green); }
   .c-kagaku .card-footer-link { background: var(--green-light); color: var(--green); }
+  .card-wrap { display:flex; flex-direction:column; gap:8px; }
+  .pdf-links { display:flex; flex-wrap:wrap; align-items:center; gap:8px; background:var(--white); border-radius:var(--radius); padding:10px 14px; box-shadow:0 2px 12px rgba(0,0,0,0.07); font-size:14px; }
+  .pdf-links .pdf-ttl { font-weight:700; color:var(--green); margin-right:4px; }
+  .pdf-links a { background:var(--green); color:#fff; text-decoration:none; padding:6px 12px; border-radius:999px; font-weight:700; }
 
   /* 生物基礎：緑（やや明るめ） */
   .c-seibutsu .card-emoji { background: #e8f5e9; }
@@ -387,6 +391,7 @@ try{localStorage.removeItem('gamba_demo_start');localStorage.removeItem('gamba_d
   <div class="cards-grid">
 
     <!-- 科学と人間生活 -->
+    <div class="card-wrap">
     <a class="subject-card c-kagaku" href="https://realizefield.github.io/kounin-kagaku/nagare/index.html" target="_blank">
       <div class="card-top">
         <div class="card-emoji">🔬</div>
@@ -396,7 +401,7 @@ try{localStorage.removeItem('gamba_demo_start');localStorage.removeItem('gamba_d
           <div class="card-level">⭐ 高認理科対応</div>
         </div>
       </div>
-      <div class="card-desc">身近な現象から、物理・化学・生物・地学を図解で学習。金属・食品・プラスチックから、光・熱・天体・火山まで、高認の頻出ポイントを解説→ドリル→確認テストの順に進められます。</div>
+      <div class="card-desc">身近な現象から、物理・化学・生物・地学を図解で学習。金属・食品・プラスチックから、光・熱・天体・火山まで、めたんの音声解説と図でつかみ、赤シートと4択ですぐ演習できます。</div>
       <div class="card-units">
         <span class="unit-tag">金属と材料</span>
         <span class="unit-tag">食品の成分</span>
@@ -405,6 +410,12 @@ try{localStorage.removeItem('gamba_demo_start');localStorage.removeItem('gamba_d
       </div>
       <div class="card-footer-link">コンテンツを見る <span>→</span></div>
     </a>
+      <div class="pdf-links">
+        <span class="pdf-ttl">📄 印刷用テキスト（PDF）</span>
+        <a href="https://realizefield.github.io/kounin-kagaku/pdf/kagaku-kakunin-text.pdf" target="_blank" download>確認テキスト</a>
+        <a href="https://realizefield.github.io/kounin-kagaku/pdf/kagaku-ensyu-text.pdf" target="_blank" download>演習テキスト</a>
+      </div>
+    </div>
 
     <!-- 生物基礎 -->
     <a class="subject-card c-seibutsu" href="https://realizefield.github.io/kounin-seibutu/index.html" target="_blank">
