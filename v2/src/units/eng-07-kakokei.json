@@ -1,0 +1,43 @@
+{
+ "id": "eng-07-kakokei", "subject": "英語", "series": "高認 中学英語やりなおし", "no": "第7章", "title": "過去形",
+ "gamba": [["GAMBA 動詞（規則変化）", "https://realizefield.github.io/j-english/JS_rv01.html"], ["GAMBA 動詞（不規則変化）", "https://realizefield.github.io/j-english/JS_irv01.html"]],
+ "goals": ["「〜しました」「〜でした」を英語で言える", "規則動詞・不規則動詞の過去形がわかる", "did / was / were で否定文・疑問文が言える"],
+ "sections": [
+  {"h": "「〜しました」＝ 動詞の過去形", "point": ["ふつうは動詞に [[ed]]　play → [[played]]", "he / she でも同じ形（s はつけない）"], "extitle": "例文まとめ",
+   "examples": [["I played tennis yesterday.", "私は昨日テニスをしました。", "アイ プレイド テニス イエスタデイ"], ["She studied English last night.", "彼女は昨夜英語を勉強しました。", "シー スタディード イングリッシュ ラスト ナイト"], ["We watched TV.", "私たちはテレビを見ました。", "ウィー ウォッチト ティーヴィー"], ["He lived in Tokyo.", "彼は東京に住んでいました。", "ヒー リヴド イン トウキョウ"]],
+   "note": "**yesterday** 昨日　**last night** 昨夜　**last week** 先週　**～ ago** ～前"},
+  {"h": "ed のつけ方と不規則動詞", "rows": [["ふつうは ed", "play → played　watch → watched"], ["e で終わる → d だけ", "live → [[lived]]　use → used"], ["子音＋y → y を i にして ed", "study → [[studied]]　try → tried"], ["形が変わる（不規則動詞）", "go → [[went]]　come → [[came]]　eat → [[ate]]　see → [[saw]]　have → [[had]]　make → made　get → got　buy → bought"]]},
+  {"h": "「〜しなかった」「〜しましたか？」は did", "point": ["否定文 ＝ [[didn't]] ＋ 動詞のもとの形", "疑問文 ＝ [[Did]] 〜 ＋ 動詞のもとの形？"],
+   "examples": [["I didn't go to school.", "私は学校に行きませんでした。", "アイ ディドント ゴウ トゥ スクール"], ["Did you eat breakfast?", "あなたは朝ごはんを食べましたか。", "ディド ユー イート ブレックファスト"], ["― Yes, I did. / No, I didn't.", "はい／いいえ", "イエス アイ ディド ／ ノー アイ ディドント"]],
+   "note": "didn't・Did のあとは、もとの形　× I didn't went."},
+  {"h": "be動詞の過去形 was / were", "point": ["am・is → [[was]]　are → [[were]]"],
+   "examples": [["I was busy yesterday.", "私は昨日忙しかったです。", "アイ ワズ ビズィ イエスタデイ"], ["They were in the park.", "彼らは公園にいました。", "ゼイ ワー イン ザ パーク"], ["She wasn't at home.", "彼女は家にいませんでした。", "シー ワズント アット ホウム"], ["Were you tired?", "あなたは疲れていましたか。", "ワー ユー タイアド"]]}
+ ],
+ "quiz": [
+  ["I (　　) tennis yesterday.", ["play", "plays", "played", "playing"], 2, "yesterday → 過去形"],
+  ["study の過去形は？", ["studyed", "studied", "studed", "studies"], 1, "y を i にして ed"],
+  ["live の過去形は？", ["lived", "liveed", "livd", "lives"], 0, "e で終わる → d"],
+  ["go の過去形は？", ["goed", "goes", "went", "gone"], 2, "不規則：go → went"],
+  ["eat の過去形は？", ["eated", "ate", "eats", "eaten"], 1, "不規則：eat → ate"],
+  ["see の過去形は？", ["saw", "seed", "seen", "sees"], 0, "不規則：see → saw"],
+  ["She (　　) to the park last week.", ["go", "goes", "went", "going"], 2, "last week → 過去形 went"],
+  ["「私は昨夜テレビを見ました」", ["I watch TV last night.", "I watched TV last night.", "I watches TV last night.", "I am watched TV last night."], 1, "watch → watched"],
+  ["「私は学校に行きませんでした」", ["I didn't went to school.", "I don't go to school.", "I didn't go to school.", "I wasn't go to school."], 2, "didn't ＋ もとの形"],
+  ["He (　　) eat lunch.（食べなかった）", ["don't", "doesn't", "didn't", "wasn't"], 2, "過去の否定 ＝ didn't"],
+  ["(　　) you eat breakfast?", ["Do", "Did", "Was", "Were"], 1, "過去の疑問 ＝ Did"],
+  ["Did you see Tom? ― Yes, I (　　).", ["do", "did", "was", "saw"], 1, "Did で聞かれたら did"],
+  ["Did she come here? の正しい形は？", ["Did she came here?", "Did she come here?", "Did she comes here?", "Does she came here?"], 1, "Did ＋ もとの形"],
+  ["I (　　) busy yesterday.", ["am", "was", "were", "did"], 1, "am の過去 ＝ was"],
+  ["They (　　) in the park.（いました）", ["was", "were", "are", "did"], 1, "are の過去 ＝ were"],
+  ["She (　　) at home.（いませんでした）", ["wasn't", "weren't", "didn't", "isn't"], 0, "is not の過去 ＝ wasn't"],
+  ["(　　) you tired?（疲れていましたか）", ["Did", "Was", "Were", "Do"], 2, "you → were"],
+  ["「2年前」", ["two years ago", "two years before ago", "ago two years", "last two years"], 0, "～ ago ＝ ～前"],
+  ["I had a good time. の意味は？", ["楽しい時間を持っています。", "楽しい時間を過ごしました。", "楽しい時間がほしいです。", "楽しい時間を過ごすつもりです。"], 1, "had ＝ have の過去形"],
+  ["We were students. の意味は？", ["私たちは学生です。", "私たちは学生でした。", "私たちは学生になります。", "私たちは学生ではありません。"], 1, "were ＝ are の過去形"]
+ ],
+ "cards": [
+  ["私は昨日テニスをしました。", "I played tennis yesterday."], ["彼女は昨夜英語を勉強しました。", "She studied English last night."], ["go の過去形", "went"], ["eat の過去形", "ate"],
+  ["see の過去形", "saw"], ["have の過去形", "had"], ["私は学校に行きませんでした。", "I didn't go to school."], ["あなたは朝ごはんを食べましたか。", "Did you eat breakfast?"],
+  ["私は昨日忙しかったです。", "I was busy yesterday."], ["彼らは公園にいました。", "They were in the park."], ["彼女は家にいませんでした。", "She wasn't at home."], ["あなたは疲れていましたか。", "Were you tired?"]
+ ]
+}

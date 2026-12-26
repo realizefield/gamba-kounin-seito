@@ -1,0 +1,43 @@
+{
+ "id": "eng-04-shinkoukei", "subject": "英語", "series": "高認 中学英語やりなおし", "no": "第4章", "title": "現在進行形",
+ "gamba": [["爆速英文法 EA10 現在進行形", "https://realizefield.github.io/j-english/EA10.html"], ["EA14 現在進行形", "https://realizefield.github.io/j-english/EA14.html"]],
+ "goals": ["「今〜しているところ」を英語で言える", "動詞に ing をつけられる", "進行形の否定文・疑問文が言える"],
+ "sections": [
+  {"h": "「今〜しているところ」＝ be動詞 ＋ ing", "point": ["[[am / are / is]] ＋ 動詞の[[ing]]形", "now（今）がよくいっしょに使われる"], "extitle": "例文まとめ",
+   "examples": [["I am playing tennis.", "私はテニスをしているところです。", "アイ アム プレイイング テニス"], ["I am cooking dinner now.", "私は今夕食を作っています。", "アイ アム クッキング ディナー ナウ"], ["She is reading a book.", "彼女は本を読んでいます。", "シー イズ リーディング ア ブック"], ["We are watching TV.", "私たちはテレビを見ています。", "ウィー アー ウォッチング ティーヴィー"], ["They are running in the park.", "彼らは公園で走っています。", "ゼイ アー ラニング イン ザ パーク"]]},
+  {"h": "ing のつけ方", "rows": [["ふつうは ing", "play → [[playing]]　read → reading　study → studying"], ["e で終わる → e をとって ing", "make → [[making]]　write → writing　use → using"], ["最後の字を重ねる", "run → [[running]]　swim → [[swimming]]　sit → sitting"]]},
+  {"h": "いつもすること と 今していること", "point": ["いつも・習慣 → I play 〜.　今 → I am playing 〜."],
+   "examples": [["I play tennis every day.", "私は毎日テニスをします。", "アイ プレイ テニス エヴリ デイ"], ["I am playing tennis now.", "私は今テニスをしています。", "アイ アム プレイイング テニス ナウ"]],
+   "note": "like（好き）・know（知っている）・have（持っている）は、ふつう進行形にしない。"},
+  {"h": "否定文と疑問文", "point": ["否定文 ＝ be動詞のうしろに [[not]]", "疑問文 ＝ [[be動詞]]を前に。答えも be動詞で"],
+   "examples": [["I am not watching TV.", "私はテレビを見ていません。", "アイ アム ノット ウォッチング ティーヴィー"], ["He isn't studying now.", "彼は今勉強していません。", "ヒー イズント スタディイング ナウ"], ["Are you cooking?", "あなたは料理をしているのですか。", "アー ユー クッキング"], ["― Yes, I am. / No, I'm not.", "はい／いいえ", "イエス アイ アム ／ ノー アイム ノット"], ["What are you doing?", "あなたは何をしているのですか。", "ワット アー ユー ドゥーイング"], ["― I am writing a letter.", "手紙を書いています。", "アイ アム ライティング ア レター"]]}
+ ],
+ "quiz": [
+  ["I am (　　) tennis now.", ["play", "plays", "playing", "played"], 2, "be動詞 ＋ ing"],
+  ["She (　　) reading a book.", ["am", "are", "is", "do"], 2, "she には is"],
+  ["They (　　) running in the park.", ["is", "are", "am", "does"], 1, "they には are"],
+  ["「私は今夕食を作っています」", ["I cook dinner now.", "I am cook dinner now.", "I am cooking dinner now.", "I cooking dinner now."], 2, "am ＋ cooking"],
+  ["make の ing 形は？", ["makeing", "making", "makking", "maks"], 1, "e をとって ing"],
+  ["run の ing 形は？", ["runing", "running", "runeing", "runs"], 1, "n を重ねる"],
+  ["swim の ing 形は？", ["swiming", "swimming", "swimeing", "swims"], 1, "m を重ねる"],
+  ["write の ing 形は？", ["writeing", "writting", "writing", "writeng"], 2, "e をとって ing"],
+  ["「私は毎日テニスをします」", ["I am playing tennis every day.", "I play tennis every day.", "I playing tennis every day.", "I am play tennis every day."], 1, "いつもすること ＝ ふつうの形"],
+  ["I (　　) music.（私は音楽が好きです）", ["am liking", "like", "am like", "likeing"], 1, "like は進行形にしない"],
+  ["「私はテレビを見ていません」", ["I don't watching TV.", "I am not watching TV.", "I not am watching TV.", "I am watching not TV."], 1, "be動詞のうしろに not"],
+  ["He (　　) studying now.", ["don't", "doesn't", "isn't", "aren't"], 2, "he には is → isn't"],
+  ["(　　) you cooking?", ["Do", "Are", "Is", "Does"], 1, "進行形の疑問文は be動詞を前に"],
+  ["Is she sleeping? ― Yes, (　　).", ["she does", "she is", "she sleeps", "I am"], 1, "be動詞で答える"],
+  ["Are they swimming? ― No, (　　).", ["they don't", "they aren't", "they isn't", "we aren't"], 1, "are not → aren't"],
+  ["What (　　) you doing?", ["do", "are", "is", "does"], 1, "What ＋ are you 〜ing?"],
+  ["What are you doing? の答えは？", ["Yes, I am.", "I am writing a letter.", "I write a letter.", "I'm fine."], 1, "していることを進行形で答える"],
+  ["She is reading a book. の意味は？", ["彼女は本を読みます。", "彼女は本を読んでいます。", "彼女は本が好きです。", "彼女は本を読みました。"], 1, "is ＋ ing ＝ 〜している"],
+  ["We are watching TV. の意味は？", ["私たちはテレビを見ています。", "私たちはテレビを見ます。", "私たちはテレビが好きです。", "私たちはテレビを見ません。"], 0, "are ＋ ing ＝ 〜している"],
+  ["正しい英文は？", ["I am knowing him.", "I know him.", "I knowing him.", "I am know him."], 1, "know は進行形にしない"]
+ ],
+ "cards": [
+  ["私はテニスをしているところです。", "I am playing tennis."], ["私は今夕食を作っています。", "I am cooking dinner now."], ["彼女は本を読んでいます。", "She is reading a book."],
+  ["彼らは公園で走っています。", "They are running in the park."], ["make の ing 形", "making"], ["run の ing 形", "running"], ["swim の ing 形", "swimming"],
+  ["私は毎日テニスをします。", "I play tennis every day."], ["私はテレビを見ていません。", "I am not watching TV."], ["あなたは料理をしているのですか。", "Are you cooking?"],
+  ["あなたは何をしているのですか。", "What are you doing?"], ["手紙を書いています。", "I am writing a letter."]
+ ]
+}
