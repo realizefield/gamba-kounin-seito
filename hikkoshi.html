@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>学習の記録をうつす｜GAMBA</title>
+<style>body{margin:0;background:#f5f3ef;color:#26303c;font:17px/1.8 "Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif}main{max-width:440px;margin:15vh auto 0;padding:26px 24px;background:#fff;border-radius:16px}p{margin:0}</style></head>
+<body><main><p id="m">学習の記録をまとめています。このままお待ちください。</p></main>
+<script>
+// 新しいGAMBAのサイトから呼ばれたときだけ、この端末にある学習の記録をまとめて持ち帰らせるページ。
+// 記録は消さない。行き先は下の NEW だけ。URLの # より後ろに入れるので、サーバーには送られない。
+(async function () {
+  var NEW = 'https://gamba.kogenyobikou.jp/hikkoshi';
+  var SKIP = /^(hikkoshi_|gamba_demo_|gamba_kounin_pass$)/;
+  var say = function (t) { document.getElementById('m').textContent = t; };
+  var n = location.hash.slice(1);
+  if (!/^[0-9a-f]{32}$/.test(n)) return say('このページは、新しいGAMBAのサイトの「記録をうつす」から開いてください。');
+  try {
+    var data = {}, i, k;
+    for (i = 0; i < localStorage.length; i++) { k = localStorage.key(i); if (!SKIP.test(k)) data[k] = localStorage.getItem(k); }
+    var bytes = new TextEncoder().encode(JSON.stringify(data)), kind = 'p';
+    if (window.CompressionStream) try {
+      bytes = new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer()); kind = 'z';
+    } catch (e) { kind = 'p'; }
+    var s = ''; for (i = 0; i < bytes.length; i += 8192) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
+    var out = kind + btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    if (out.length > 1500000) return say('記録が大きすぎて、うつせませんでした。先生に知らせてください。記録はそのまま残っています。');
+    location.replace(NEW + '#' + n + '.' + out);
+  } catch (e) { say('記録を読めませんでした。先生に知らせてください。記録はそのまま残っています。'); }
+})();
+</script></body></html>
