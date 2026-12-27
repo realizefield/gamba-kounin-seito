@@ -34,6 +34,11 @@
   /* ===== 科目バッジ一覧（ヒーロー下） ===== */
   .subject-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 20px 24px 28px; background: var(--navy); }
   .sbadge { font-size: 0.72rem; font-weight: 700; padding: 4px 13px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.35); color: rgba(255,255,255,0.9); background: rgba(255,255,255,0.1); letter-spacing: 0.06em; }
+  a.sbadge { text-decoration:none; cursor:pointer; transition:background .15s; }
+  a.sbadge:hover, a.sbadge:focus-visible { background:rgba(255,255,255,0.3); color:#fff; }
+  html { scroll-behavior:smooth; }
+  .subject-card[id] { scroll-margin-top:16px; }
+  .subject-card:target { outline:3px solid #e8a33d; outline-offset:3px; }
 
   .container { max-width: 900px; margin: 0 auto; padding: 40px 20px 60px; }
 
@@ -167,15 +172,15 @@
 
 <!-- 科目バッジ -->
 <div class="subject-badges">
-  <span class="sbadge">📖 国語</span>
-  <span class="sbadge">🔤 英語</span>
-  <span class="sbadge">📐 数学</span>
-  <span class="sbadge">🌏 地理</span>
-  <span class="sbadge">📜 歴史</span>
-  <span class="sbadge">⚖️ 公共</span>
-  <span class="sbadge">💻 情報</span>
-  <span class="sbadge">🔬 科学と人間生活</span>
-  <span class="sbadge">🌿 生物基礎</span>
+  <a class="sbadge" href="#kokugo">📖 国語</a>
+  <a class="sbadge" href="#eigo">🔤 英語</a>
+  <a class="sbadge" href="#sugaku">📐 数学</a>
+  <a class="sbadge" href="#chiri">🌏 地理</a>
+  <a class="sbadge" href="#rekishi">📜 歴史</a>
+  <a class="sbadge" href="#koukyou">⚖️ 公共</a>
+  <a class="sbadge" href="#joho">💻 情報</a>
+  <a class="sbadge" href="#kagaku">🔬 科学と人間生活</a>
+  <a class="sbadge" href="#seibutsu">🌿 生物基礎</a>
 </div>
 
 <div class="container">
@@ -212,7 +217,7 @@
   <div class="cards-grid">
 
     <!-- 国語 -->
-    <a class="subject-card c-kokugo" href="https://realizefield.github.io/kotenbunpou/kotenbunpou1.html" target="_blank">
+    <a id="kokugo" class="subject-card c-kokugo" href="https://realizefield.github.io/kotenbunpou/kotenbunpou1.html" target="_blank">
       <div class="card-top">
         <div class="card-emoji">📖</div>
         <div class="card-info">
@@ -232,7 +237,7 @@
     </a>
 
     <!-- 英語（高認英単語） -->
-    <a class="subject-card c-english" href="https://realizefield.github.io/kounin_english_word/hs_index.html" target="_blank">
+    <a id="eigo" class="subject-card c-english" href="https://realizefield.github.io/kounin_english_word/hs_index.html" target="_blank">
       <div class="card-top">
         <div class="card-emoji">🔤</div>
         <div class="card-info">
@@ -311,7 +316,7 @@
     </a>
 
     <!-- 数学 -->
-    <a class="subject-card c-math" href="https://realizefield.github.io/j-math/gamba_chugaku.html" target="_blank">
+    <a id="sugaku" class="subject-card c-math" href="https://realizefield.github.io/j-math/gamba_chugaku.html" target="_blank">
       <div class="card-top">
         <div class="card-emoji">📐</div>
         <div class="card-info">
@@ -352,7 +357,7 @@
     </a>
 
     <!-- 地理 -->
-    <a class="subject-card c-chiri card-coming" href="#">
+    <a id="chiri" class="subject-card c-chiri card-coming" href="#">
       <div class="card-top">
         <div class="card-emoji">🌏</div>
         <div class="card-info">
@@ -372,7 +377,7 @@
     </a>
 
     <!-- 歴史総合（音声解説つき・新版） -->
-    <a class="subject-card c-history" href="https://realizefield.github.io/rekishisougou/h-rekishi-sougou/h-rekishi-sougou.html" target="_blank">
+    <a id="rekishi" class="subject-card c-history" href="https://realizefield.github.io/rekishisougou/h-rekishi-sougou/h-rekishi-sougou.html" target="_blank">
       <div class="card-top">
         <div class="card-emoji">🔊</div>
         <div class="card-info">
@@ -392,7 +397,7 @@
     </a>
 
     <!-- 公共 -->
-    <a class="subject-card c-koukyou" href="https://realizefield.github.io/koukyou/" target="_blank">
+    <a id="koukyou" class="subject-card c-koukyou" href="https://realizefield.github.io/koukyou/" target="_blank">
       <div class="card-top">
         <div class="card-emoji">⚖️</div>
         <div class="card-info">
@@ -412,7 +417,7 @@
     </a>
 
     <!-- 情報1 -->
-    <a class="subject-card c-joho" href="https://realizefield.github.io/kounin-joho/joho_index.html" target="_blank">
+    <a id="joho" class="subject-card c-joho" href="https://realizefield.github.io/kounin-joho/joho_index.html" target="_blank">
       <div class="card-top">
         <div class="card-emoji">💻</div>
         <div class="card-info">
@@ -433,7 +438,7 @@
     </a>
 
     <!-- 科学と人間生活 -->
-    <a class="subject-card c-kagaku card-coming" href="#">
+    <a id="kagaku" class="subject-card c-kagaku card-coming" href="#">
       <div class="card-top">
         <div class="card-emoji">🔬</div>
         <div class="card-info">
@@ -453,7 +458,7 @@
     </a>
 
     <!-- 生物基礎 -->
-    <a class="subject-card c-seibutsu" href="https://realizefield.github.io/seibutukiso/gamba_kounin_science.html" target="_blank">
+    <a id="seibutsu" class="subject-card c-seibutsu" href="https://realizefield.github.io/seibutukiso/gamba_kounin_science.html" target="_blank">
       <div class="card-top">
         <div class="card-emoji">🌿</div>
         <div class="card-info">
