@@ -37,12 +37,25 @@
     if (path.charAt(path.length - 1) === '/') path += 'index.html';
     return path.toLowerCase();
   }
+  // 1ページに全単元が入っている教材（URLの終わりの #u番号 で単元が決まる）は、体験できる最後の単元番号で止めます
+  var LIMIT = {"/rekishisougou/h-rekishi-sougou/h-rekishi-sougou.html":13};
   function blocked(u) {
-    return u.origin === location.origin && BLOCK[key(u.pathname)] === 1;
+    if (u.origin !== location.origin) return false;
+    var k = key(u.pathname);
+    if (BLOCK[k] === 1) return true;
+    var m = LIMIT[k] && (u.hash || '').match(/^#u(\d+)/);
+    return !!m && +m[1] > LIMIT[k];
   }
 
   // 1) 止める対象のページを直接開いたとき
   if (blocked(location)) { location.replace(ENTRANCE); return; }
+  if (LIMIT[key(location.pathname)]) {
+    // ページの中で単元を切りかえたとき（# だけが変わる）も止めます
+    var check = function () { if (blocked(location)) location.replace(ENTRANCE); };
+    var rs = history.replaceState;
+    history.replaceState = function () { rs.apply(history, arguments); check(); };
+    window.addEventListener('hashchange', check);
+  }
 
   // 3日目・7日目（最終日）のごあいさつ：その日に最初に開いたページで1回だけ出します
   (function () {
