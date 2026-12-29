@@ -135,6 +135,18 @@ try{localStorage.removeItem('gamba_demo_start');localStorage.removeItem('gamba_d
   .pdf-links .pdf-ttl { font-weight:700; color:var(--green); margin-right:4px; }
   .pdf-links a { background:var(--green); color:#fff; text-decoration:none; padding:6px 12px; border-radius:999px; font-weight:700; }
 
+  /* 物理基礎：青 */
+  .c-butsuri .card-emoji { background: #e6edf8; }
+  .c-butsuri .card-category { background: #1f5fa8; color: white; }
+  .c-butsuri .unit-tag { background: #e6edf8; color: #1f5fa8; }
+  .c-butsuri .card-footer-link { background: #e6edf8; color: #1f5fa8; }
+
+  /* 化学基礎：青緑 */
+  .c-kagakukiso .card-emoji { background: #e0f2f1; }
+  .c-kagakukiso .card-category { background: #0f766e; color: white; }
+  .c-kagakukiso .unit-tag { background: #e0f2f1; color: #0f766e; }
+  .c-kagakukiso .card-footer-link { background: #e0f2f1; color: #0f766e; }
+
   /* 生物基礎：緑（やや明るめ） */
   .c-seibutsu .card-emoji { background: #e8f5e9; }
   .c-seibutsu .card-category { background: #388e3c; color: white; }
@@ -205,6 +217,8 @@ try{localStorage.removeItem('gamba_demo_start');localStorage.removeItem('gamba_d
   <a class="sbadge" href="#koukyou">⚖️ 公共</a>
   <a class="sbadge" href="#joho">💻 情報</a>
   <a class="sbadge" href="#kagaku">🔬 科学と人間生活</a>
+  <a class="sbadge" href="#butsuri">🚀 物理基礎</a>
+  <a class="sbadge" href="#kagakukiso">🧪 化学基礎</a>
   <a class="sbadge" href="#seibutsu">🌿 生物基礎</a>
   <a class="sbadge" href="#text">📄 テキスト</a>
 </div>
@@ -439,7 +453,48 @@ try{localStorage.removeItem('gamba_demo_start');localStorage.removeItem('gamba_d
       </div>
     </div>
 
+    <!-- 物理基礎 -->
+    <a id="butsuri" class="subject-card c-butsuri" href="https://realizefield.github.io/kounin-butsuri/" target="_blank">
+      <div class="card-top">
+        <div class="card-emoji">🚀</div>
+        <div class="card-info">
+          <div class="card-category">物理基礎</div>
+          <div class="card-name">高認GAMBA物理</div>
+          <div class="card-level">⭐ 全19単元　高認物理基礎対応</div>
+        </div>
+      </div>
+      <div class="card-desc">速さ・力・エネルギーから、熱・波・電気・放射線・探究まで。高認に出るところだけを集めました。まとめを読んで、例題と類題で少しずつ練習できます。</div>
+      <div class="card-units">
+        <span class="unit-tag">力と運動</span>
+        <span class="unit-tag">エネルギーと熱</span>
+        <span class="unit-tag">波と音</span>
+        <span class="unit-tag">電気と放射線</span>
+      </div>
+      <div class="card-footer-link">コンテンツを見る <span>→</span></div>
+    </a>
+
+    <!-- 化学基礎 -->
+    <a id="kagakukiso" class="subject-card c-kagakukiso" href="https://realizefield.github.io/kounin-kagakukiso/" target="_blank">
+      <div class="card-top">
+        <div class="card-emoji">🧪</div>
+        <div class="card-info">
+          <div class="card-category">化学基礎</div>
+          <div class="card-name">高認GAMBA化学</div>
+          <div class="card-level">⭐ 高認化学基礎対応</div>
+        </div>
+      </div>
+      <div class="card-desc">原子・化学結合・物質量・酸と塩基・酸化還元まで。めたんの音声解説と赤シートで覚えて、4択で確かめられます。年度別の類題もあります。</div>
+      <div class="card-units">
+        <span class="unit-tag">物質の構成</span>
+        <span class="unit-tag">化学結合</span>
+        <span class="unit-tag">物質量</span>
+        <span class="unit-tag">酸・塩基と酸化還元</span>
+      </div>
+      <div class="card-footer-link">コンテンツを見る <span>→</span></div>
+    </a>
+
     <!-- 生物基礎 -->
+    <div class="card-wrap">
     <a id="seibutsu" class="subject-card c-seibutsu" href="https://realizefield.github.io/kounin-seibutu/kyuban/index.html" target="_blank">
       <div class="card-top">
         <div class="card-emoji">🌿</div>
@@ -458,6 +513,11 @@ try{localStorage.removeItem('gamba_demo_start');localStorage.removeItem('gamba_d
       </div>
       <div class="card-footer-link">コンテンツを見る <span>→</span></div>
     </a>
+      <div class="pdf-links">
+        <span class="pdf-ttl">✍️ 過去問類題</span>
+        <a href="https://realizefield.github.io/kounin-seibutu/nagare/ruidai.html" target="_blank">10回分・200問</a>
+      </div>
+    </div>
 
     <!-- 地学基礎 -->
     <a class="subject-card c-kagaku" href="https://realizefield.github.io/chigaku-kiso/nagare/index.html" target="_blank">
