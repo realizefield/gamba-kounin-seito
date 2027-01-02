@@ -1,0 +1,44 @@
+{
+ "id": "eng-03-gimonshi", "subject": "英語", "series": "高認 中学英語やりなおし", "no": "第3章", "title": "疑問詞（What・Who など）",
+ "gamba": [["爆速英文法 EA08 疑問詞 What / Who", "https://realizefield.github.io/j-english/EA08.html"], ["EA09 疑問詞 Where / When / How", "https://realizefield.github.io/j-english/EA09.html"], ["EA12 When / Where / How many / Who", "https://realizefield.github.io/j-english/EA12.html"]],
+ "goals": ["「何」「だれ」「どこ」「いつ」「どう」をたずねられる", "疑問詞の質問に答えられる", "How many / How old が使える"],
+ "sections": [
+  {"h": "疑問詞は文のいちばん前", "point": ["疑問詞 ＋ ふつうの疑問文の形", "答えは Yes / No ではなく、聞かれたことを答える"],
+   "rows": [["[[What]]", "何"], ["[[Who]]", "だれ"], ["[[Where]]", "どこ"], ["[[When]]", "いつ"], ["[[How]]", "どう・どうやって"]]},
+  {"h": "What「何」と Who「だれ」", "extitle": "例文まとめ",
+   "examples": [["What is this?", "これは何ですか。", "ワット イズ ディス"], ["― It is a pen.", "それはペンです。", "イット イズ ア ペン"], ["What do you like?", "あなたは何が好きですか。", "ワット ドゥ ユー ライク"], ["― I like music.", "音楽が好きです。", "アイ ライク ミュージック"], ["What time is it?", "何時ですか。", "ワット タイム イズ イット"], ["― It is seven.", "7時です。", "イット イズ セヴン"], ["Who is she?", "彼女はだれですか。", "フー イズ シー"], ["― She is my sister.", "私の姉（妹）です。", "シー イズ マイ シスター"]]},
+  {"h": "Where「どこ」と When「いつ」",
+   "examples": [["Where is my bag?", "私のかばんはどこですか。", "ウェア イズ マイ バッグ"], ["― It is on the desk.", "机の上にあります。", "イット イズ オン ザ デスク"], ["Where do you live?", "あなたはどこに住んでいますか。", "ウェア ドゥ ユー リヴ"], ["― I live in Kumamoto.", "熊本に住んでいます。", "アイ リヴ イン クマモト"], ["When is your birthday?", "あなたの誕生日はいつですか。", "ウェン イズ ユア バースデイ"], ["― It is May 5.", "5月5日です。", "イット イズ メイ フィフス"], ["When do you play tennis?", "あなたはいつテニスをしますか。", "ウェン ドゥ ユー プレイ テニス"], ["― On Sunday.", "日曜日です。", "オン サンデイ"]]},
+  {"h": "How「どう・どうやって」", "point": ["How many 〜? ＝ [[いくつ]]　How old 〜? ＝ [[何歳]]"],
+   "examples": [["How are you?", "元気ですか。", "ハウ アー ユー"], ["― I'm fine.", "元気です。", "アイム ファイン"], ["How do you go to school?", "どうやって学校に行きますか。", "ハウ ドゥ ユー ゴウ トゥ スクール"], ["― By bus.", "バスで。", "バイ バス"], ["How old are you?", "あなたは何歳ですか。", "ハウ オウルド アー ユー"], ["― I'm twenty.", "20歳です。", "アイム トウェンティ"], ["How many cats do you have?", "ねこを何びき飼っていますか。", "ハウ メニー キャッツ ドゥ ユー ハヴ"], ["― I have two cats.", "2ひきです。", "アイ ハヴ トゥー キャッツ"]],
+   "note": "How many のあとは **cats** のように複数の形"}
+ ],
+ "quiz": [
+  ["(　　) is this? ― It is a pen.", ["What", "Who", "Where", "When"], 0, "「何」 ＝ What"],
+  ["(　　) is she? ― She is my sister.", ["What", "Who", "Where", "How"], 1, "「だれ」 ＝ Who"],
+  ["(　　) is my bag? ― It is on the desk.", ["When", "Who", "Where", "How"], 2, "場所を答えている ＝ Where"],
+  ["(　　) is your birthday? ― It is May 5.", ["When", "Where", "What", "Who"], 0, "日付を答えている ＝ When"],
+  ["(　　) do you go to school? ― By bus.", ["What", "Where", "How", "Who"], 2, "方法 ＝ How"],
+  ["「何時ですか」", ["What time is it?", "When time is it?", "What is time?", "How time is it?"], 0, "何時 ＝ What time"],
+  ["「あなたは何歳ですか」", ["What old are you?", "How old are you?", "How many old are you?", "Who old are you?"], 1, "何歳 ＝ How old"],
+  ["「ねこを何びき飼っていますか」 How many (　　) do you have?", ["cat", "cats", "a cat", "the cat"], 1, "How many のあとは複数の形"],
+  ["「あなたはどこに住んでいますか」", ["Where are you live?", "Where you live?", "Where do you live?", "Do you live where?"], 2, "Where ＋ do you 〜?"],
+  ["「あなたは何が好きですか」", ["What do you like?", "What are you like?", "What you like?", "Do you like what?"], 0, "What ＋ do you 〜?"],
+  ["What do you like? の答えは？", ["Yes, I do.", "I like music.", "No, I don't.", "It is music."], 1, "Yes / No では答えない"],
+  ["Where is Tom? の答えは？", ["He is in the park.", "He is my brother.", "Yes, he is.", "He is ten."], 0, "場所を答える"],
+  ["Who is that man? の答えは？", ["He is in the kitchen.", "He is my father.", "Yes, he is.", "He is fine."], 1, "だれかを答える"],
+  ["How are you? の答えは？", ["I'm fine.", "I'm Tom.", "I'm twenty.", "By bus."], 0, "調子を答える"],
+  ["When do you play tennis? の答えは？", ["At the park.", "On Sunday.", "With Ken.", "By bike."], 1, "いつ ＝ 時を答える"],
+  ["How old is your father? の答えは？", ["He is fine.", "He is a teacher.", "He is fifty.", "He is tall."], 2, "年齢を答える"],
+  ["How many books do you have? の答えは？", ["I have ten books.", "I have a book store.", "Yes, I do.", "I like books."], 0, "数を答える"],
+  ["(　　) does she live? ― She lives in Osaka.", ["What", "Where", "When", "Who"], 1, "場所 ＝ Where"],
+  ["When is your birthday? の意味は？", ["あなたの誕生日はどこですか。", "あなたの誕生日はいつですか。", "あなたの誕生日は何ですか。", "あなたは何歳ですか。"], 1, "When ＝ いつ"],
+  ["How do you go to school? の意味は？", ["学校は好きですか。", "学校はどこですか。", "どうやって学校に行きますか。", "いつ学校に行きますか。"], 2, "How ＝ どうやって"]
+ ],
+ "cards": [
+  ["これは何ですか。", "What is this?"], ["何時ですか。", "What time is it?"], ["あなたは何が好きですか。", "What do you like?"], ["彼女はだれですか。", "Who is she?"],
+  ["私のかばんはどこですか。", "Where is my bag?"], ["あなたはどこに住んでいますか。", "Where do you live?"], ["あなたの誕生日はいつですか。", "When is your birthday?"],
+  ["元気ですか。", "How are you?"], ["どうやって学校に行きますか。", "How do you go to school?"], ["あなたは何歳ですか。", "How old are you?"],
+  ["ねこを何びき飼っていますか。", "How many cats do you have?"], ["いつテニスをしますか。", "When do you play tennis?"]
+ ]
+}
